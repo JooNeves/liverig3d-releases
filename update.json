@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.149",
+  "version": "4.9.150",
   "date": "2026-11-28",
-  "notes": "Rodar 90° nos fixtures e sólidos, aparelhos no chão ficam no tampo dos estrados, etiquetas de layers bloqueados não se escolhem, estrados sem nome escrito.",
-  "notesEn": "Rotate 90° on fixtures and solids, floor fixtures sit on top of decks, labels on locked layers are not selectable, no names on decks.",
+  "notes": "Mover/Copiar com distância escrita nas vistas de frente/lado pelo eixo certo; barra de estado com X Y Z; as linhas do desenho à frente das peças já não ficam tapadas; Layer 'vários' com escolhas misturadas; torres de andaime com Layer nas Propriedades e no botão direito.",
+  "notesEn": "Typed Move/Copy distances in front/side views go along the right axis; status bar shows X Y Z; drawing lines in front of objects are no longer hidden; Layer shows 'several' for mixed selections; scaffold towers have a Layer in Properties and the right-click menu.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "5a86aaeedb6b6f67d4426ef098b8f0de2a13d517e796e2d3739ed222eedde9a2",
-      "size": 50193165,
-      "sig": "d56771745a1638fdfb57fbb74f778e2a3d17f89fcd1695d6b498eb592a8a771a0c8bc4594770a988e96a632dc275373cd535809b2e278b536e009a03ac47b505"
+      "sha256": "ec72b1fdea65c674b1b11479ee0bcc8bd67aa41f111cf1651c0751a001f19b10",
+      "size": 50199893,
+      "sig": "2efb53ab39966f24b54cff4ce761e3d476633b4467ef17ccd670806d7748bd40483ec0d51d14439c2a6de296d60e3d98c63ac1a74293ac7429f0440dc5ee4a0f"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "0b56ab3fa64c192e27ea07394ade28b4df5147fc6a0941db3926d9b6051ed10e",
-      "size": 96007998,
-      "sig": "c5af63b8357b19be5e48052c11d25fb19db19f678fbedcbde952ca9498f06952eda4ed6db0180e4d96d9ab1701c0245a6b5bba258adf85f278aca1f0052b4407"
+      "sha256": "15eb928c514e960f7d260272f167e2c84de8559051d18775114d776391b73a18",
+      "size": 96013781,
+      "sig": "a3d8c2d600427c2ad73320375f6b73d856c8cdb7ca8b8963b971fe54a1db9c307fc44b63886ce719fc204a76b35d19b3a459b006c5889193ecabac1de0845806"
     }
   }
 }
