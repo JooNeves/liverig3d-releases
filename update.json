@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.148",
+  "version": "4.9.149",
   "date": "2026-11-28",
-  "notes": "Correções do desenho de luz refeito com o rato: contagem dos motores, layer novo à vista e Tornar atual, pesquisa da Biblioteca, Os meus aparelhos no Equipamento, teclado para a vista.",
-  "notesEn": "Fixes from redrawing a lighting design with the mouse: hoist count, new layer in view and Make current, Library search, My fixtures in Equipment, keyboard to the view.",
+  "notes": "Rodar 90° nos fixtures e sólidos, aparelhos no chão ficam no tampo dos estrados, etiquetas de layers bloqueados não se escolhem, estrados sem nome escrito.",
+  "notesEn": "Rotate 90° on fixtures and solids, floor fixtures sit on top of decks, labels on locked layers are not selectable, no names on decks.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "f2e3ab8bcc9d05da0e60a5a4b57a1a469d6fea8c0226a8c143b090c761c0c266",
-      "size": 50189479,
-      "sig": "cd1604711c16e5e8243f2438750d08fc203c2c06224a0aadf16652b4e016245684085f7c299f364fd4cacc38e6decbc331436688ba0b8fbe4ee4746553e31a09"
+      "sha256": "5a86aaeedb6b6f67d4426ef098b8f0de2a13d517e796e2d3739ed222eedde9a2",
+      "size": 50193165,
+      "sig": "d56771745a1638fdfb57fbb74f778e2a3d17f89fcd1695d6b498eb592a8a771a0c8bc4594770a988e96a632dc275373cd535809b2e278b536e009a03ac47b505"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "144affcd4ab2af06d139be04934d5e762c2062d4817597d07bb0f97e2d1976b8",
-      "size": 95995870,
-      "sig": "f7219a4102dd1a53094c1be0b392727789b24a6e821830d8aaf6a12cef9ef97059a60820e23d3a5b956f60020c7de345f7bfb21035324fd5c56ab47196741704"
+      "sha256": "0b56ab3fa64c192e27ea07394ade28b4df5147fc6a0941db3926d9b6051ed10e",
+      "size": 96007998,
+      "sig": "c5af63b8357b19be5e48052c11d25fb19db19f678fbedcbde952ca9498f06952eda4ed6db0180e4d96d9ab1701c0245a6b5bba258adf85f278aca1f0052b4407"
     }
   }
 }
