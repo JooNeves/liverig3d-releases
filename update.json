@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.156",
+  "version": "4.9.157",
   "date": "2026-11-29",
-  "notes": "Coluna do Fixture ID na lista Projeto; janela das etiquetas com o aparelho desenhado e a quem aplicar (mesmo tipo, truss, grupo); numerar fixtures na janela de numerar dos motores; unpatch no Live e patch mais rápido.",
-  "notesEn": "Fixture ID column in the Project list; labels window with the fixture drawn and scopes (same type, truss, group); fixture numbering in the hoist numbering window; Live unpatch and faster patching.",
+  "notes": "Parede de LED: o que sobra na altura ou na largura vai em módulos mais pequenos da mesma marca e série da biblioteca (ex.: 0,5 × 0,5 m por baixo de colunas de 0,5 × 1 m).",
+  "notesEn": "LED wall: leftover height or width is filled with smaller modules of the same brand and series from the library (e.g. 0.5 × 0.5 m under 0.5 × 1 m columns).",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "f0b019eb8d20eb9bc1b8605248aa50c4a67ab788dde9bd3acaff82a574abc614",
-      "size": 50289567,
-      "sig": "5d13ee6a9395dd846b8cb46ca63a98bd9842ff26f58fab480997267e015a247010fbf6e55a0b9a7a496e563c6d9cc7ced377901e165c2309aaf6c3e5de5dfe0c"
+      "sha256": "23a0160bddd73563061973c463b6627fb954beb5d8ec5c83781b22e916740a81",
+      "size": 50302194,
+      "sig": "acf0be13465dd50c9d93f02d63003a8319d6d115864c2a08f908e20849b32e1da0cfe391d1b45adff1073c76c32ddcc70451c1d4602e0618e9994a0d52446a08"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "5adc2a0fe984caf1946ff14753ea142eae1c16d07a52aaa050e9502fc7969e3d",
-      "size": 96175808,
-      "sig": "18f705e3c0503641cbfb05a217d5c11db0cfeffbfe5af60817267c95ee7a9c8c4d454c9a799bf507dfe4416989bdd099a3248a28c3ffb69e8db5a265b0787905"
+      "sha256": "4fddb56c44961cf3d914e6d260b8682dd2334906b71b8bf98e549a4429530df8",
+      "size": 96195753,
+      "sig": "c1ad3ed9b8a464a3a06f8a5704263966c8332c766dec4372267ba2eff4b414401b9bf1d81a8358f9a4cc7f4c818ce73153d3a1667c9db296f8a3b3d08750bf06"
     }
   }
 }
