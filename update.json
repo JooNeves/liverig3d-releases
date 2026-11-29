@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.155",
+  "version": "4.9.156",
   "date": "2026-11-29",
-  "notes": "Painéis LED da mesma marca penduram-se uns debaixo dos outros (colunas mistas). O IBC já não é um cubo. A janela de seleção apanha as torres de andaime.",
-  "notesEn": "LED panels of the same brand hang below each other (mixed columns). The IBC is no longer a cube. The selection window picks scaffold towers.",
+  "notes": "Coluna do Fixture ID na lista Projeto; janela das etiquetas com o aparelho desenhado e a quem aplicar (mesmo tipo, truss, grupo); numerar fixtures na janela de numerar dos motores; unpatch no Live e patch mais rápido.",
+  "notesEn": "Fixture ID column in the Project list; labels window with the fixture drawn and scopes (same type, truss, group); fixture numbering in the hoist numbering window; Live unpatch and faster patching.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "25b7179c26729886f8907c9e3ed8bf76cfa2c2bc27fe91186c0b2d60967b2576",
-      "size": 50259910,
-      "sig": "8d5801f0e5af328f861756d542ed8c84c8bba32d32a6f25b6fe2defc156c8f41acc3436f8bd4c177d5eb168593235594db756a1bd6d18577ffd7d55a73f50e0c"
+      "sha256": "f0b019eb8d20eb9bc1b8605248aa50c4a67ab788dde9bd3acaff82a574abc614",
+      "size": 50289567,
+      "sig": "5d13ee6a9395dd846b8cb46ca63a98bd9842ff26f58fab480997267e015a247010fbf6e55a0b9a7a496e563c6d9cc7ced377901e165c2309aaf6c3e5de5dfe0c"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "adbb76a1db3bed3e3178243c8e6529e746ac633cf9bee48ca11df78912f1689c",
-      "size": 96136276,
-      "sig": "8e98a92a34efafdd7936b58849cef8405cec63566ec26b1d059ee4447e684a1aef644c92f8b2b3195b87ab7adbaea38c67119c2609870f87cc6ec9eef82de909"
+      "sha256": "5adc2a0fe984caf1946ff14753ea142eae1c16d07a52aaa050e9502fc7969e3d",
+      "size": 96175808,
+      "sig": "18f705e3c0503641cbfb05a217d5c11db0cfeffbfe5af60817267c95ee7a9c8c4d454c9a799bf507dfe4416989bdd099a3248a28c3ffb69e8db5a265b0787905"
     }
   }
 }
