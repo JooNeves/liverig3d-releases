@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.151",
+  "version": "4.9.152",
   "date": "2026-11-29",
-  "notes": "Aparelhos presos a tubos ao alto ficam deitados à altura da agarra; o Pan roda só a lira e o Tilt o corpo; rotação em relação ao truss/tubo; tubo solto e tubo em base de chão na Biblioteca; mexer o rato com uma ferramenta mais rápido.",
-  "notesEn": "Fixtures clamped to upright pipes lie horizontal at the clamp height; Pan turns only the yoke and Tilt the body; rotation relative to the truss/pipe; loose pipe and pipe on a floor base in the Library; faster mouse moves with a tool.",
+  "notes": "Andaimes: mover (Ctrl+M), copiar/colar, diagonais em todos os vãos de fora, roda do rato nas opções da roseta; espelhar pela linha do rato ou X = 0 / Y = 0 com tudo o escolhido; colar à altura nas vistas de frente; distribuir em tubos e cilindros; mover fixtures leva as propriedades; as malhas não passam a caixas ao longe; linhas guia X Y Z; truss de pé/inclinado de frente; bases de chão 1 m e 0,5 m.",
+  "notesEn": "Scaffolding: move (Ctrl+M), copy/paste, diagonals in every outer bay, mouse wheel cycles rosette options; mirror by mouse line or X = 0 / Y = 0 for everything selected; paste at height in front views; distribute on pipes and cylinders; moved fixtures keep their properties; meshes keep their shape far away; X Y Z guide lines; upright/sloped truss from front views; 1 m and 0.5 m floor bases.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "f6bb0d5838e5e39b2a1dd883bca794421b4d6082322ed06f2d031cf4178b5726",
-      "size": 50216097,
-      "sig": "887cd493aee658192a338e211debb299f41ea638dee708f25fbe94174b9753cc95eba502dc46c2077512a147e298993a2f0a33d8ab177e3546a4250936954f0e"
+      "sha256": "07096efaac535ef0beda5b367fa2a1651903cc02e0c7bc8232acab8f2d7de551",
+      "size": 50235414,
+      "sig": "24ce300e8e66c034bcac4d8af8238a7d0cf2d48dbedf404511042b76649e7a639863b7fb70cecdcce138f4615a5314891fec6732f34f7a64b95ecfdf8805a90c"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "6bafcf6b30f60f9e650b5b5a35a97eddc74479a0cb4db65b92fc3238b02ca308",
-      "size": 96070541,
-      "sig": "2d40e5d85c61ffe3a0a12102655be1dde8e991542c580cc49371cc41900d8f2b482c84cc8be80e7c38be8b246684591d755bedffff6a29059e150ca240a61b0e"
+      "sha256": "eed4c91b7b3adac35ddc92dc2193501f3c8187154c9e482d903c2651f73b565d",
+      "size": 96111482,
+      "sig": "46edeaf103ed1eab0172bdda6611c6bae364bea2fefe1a6b26e4dbea5c26c42d38b7ae11ecf17cf1a719c744346ba990d72e76c8c07da8247370d5eb63121b04"
     }
   }
 }
