@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.160",
+  "version": "4.9.161",
   "date": "2026-11-29",
-  "notes": "O peso da corrente entra no cálculo com o do motor; colunas de peso do motor e da corrente; modelos CM com a capacidade no nome; larguras das colunas das tabelas da folha editáveis.",
-  "notesEn": "Chain weight enters the calculation with the hoist weight; hoist and chain weight columns; CM models named with capacity; editable column widths in sheet tables.",
+  "notes": "Lista de motores do Rigging editada como uma folha de cálculo (células, copiar/colar, largura e ordem das colunas); tabelas das folhas sem a contagem e sem o aviso de linhas a mais no PDF; ordem das colunas arrastando os títulos.",
+  "notesEn": "Rigging hoist list edited like a spreadsheet (cells, copy/paste, column width and order); sheet tables without the row count and without the overflow note in the PDF; column order by dragging headers.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "f2d06b4ea8501e6559ba8188aab6051c4740a4926a29dd6b79cc9e35b8ad48ae",
-      "size": 50340865,
-      "sig": "4f55102c6de681728f04906bbcb2e9ca1f79c9022193a6493e2ca371c5cb53406faff356486c6019a788ee709be56f83c19c28b737c64856d8d71ae790cc7208"
+      "sha256": "cd1afe18ce740ee96af5d81d808a43166c8f9a6b6b2fa6297b52c380a33a426b",
+      "size": 50388108,
+      "sig": "63e8c9ab13572edf152bf179e93cdf9bec723bee3a9bb23bcb2559653ff92ea2f2c039d66472c53d2265354d16a50bec0a512844d0e7f21cb2203f3ef7330c05"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "5fb4a6fe11d3d36b8a5460c337a57ed24230c1f6df36e4745a3cf66dba826650",
-      "size": 96290695,
-      "sig": "2b5e29f9e81b2fdf6df2f8d6ae06cf2939e86f2e34e8e7e944c45af453656a8bdef1a9491c7869b8c7d7fdcd4d69808b6138d03ccd3bfc76b20129eac8a2bf0a"
+      "sha256": "9e342c90a8ea517a62c09f83f772ee95213a7d46556c984676e701f65b6516a0",
+      "size": 96337032,
+      "sig": "846c230d8ca86ec485bad9427f8f1d96d4a5dd06dd925f9fa7dd94af350044762978148338490797c4e648e8c60dfe5bccd4413738d7e2576d878e7830826d02"
     }
   }
 }
