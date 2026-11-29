@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.154",
+  "version": "4.9.155",
   "date": "2026-11-29",
-  "notes": "Aparelhos: três rotações nas Propriedades — rotação no truss (nova, à volta do tubo do truss), rotação da base e rotação da lira (pan), mais o tilt. Também na 4.9.153: lista de motores no Rigging, roda do Layher presa à roseta, espelhar aparelhos pendurados.",
-  "notesEn": "Fixtures: three rotations in Properties — rotation on the truss (new, around the truss tube), base rotation and yoke rotation (pan), plus tilt. Also from 4.9.153: hoist list in Rigging, Layher wheel keeps the rosette, mirroring hung fixtures.",
+  "notes": "Painéis LED da mesma marca penduram-se uns debaixo dos outros (colunas mistas). O IBC já não é um cubo. A janela de seleção apanha as torres de andaime.",
+  "notesEn": "LED panels of the same brand hang below each other (mixed columns). The IBC is no longer a cube. The selection window picks scaffold towers.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "7b769070e7e5808341b9fda8b759f7aa4971736f97cbf2cdce3006297c262250",
-      "size": 50247977,
-      "sig": "f99d15b2caae934d4791973d96ed985a816fbb0eda787cc610032c25e0d4ecc7868315627da87b2dd383ff4186482277bc41b96f8b2d8f2fa747ac244e2dc50b"
+      "sha256": "25b7179c26729886f8907c9e3ed8bf76cfa2c2bc27fe91186c0b2d60967b2576",
+      "size": 50259910,
+      "sig": "8d5801f0e5af328f861756d542ed8c84c8bba32d32a6f25b6fe2defc156c8f41acc3436f8bd4c177d5eb168593235594db756a1bd6d18577ffd7d55a73f50e0c"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "f0cde3f97e64433af2c2f82a00c2dde462ec1b9335401786c12bd41141fc2595",
-      "size": 96122320,
-      "sig": "02f4de4435b44c0ddc54d4558e286f87b7e7e82fd9fcb65c6b4d7a9be3f1c6dac67efcfd620b5ba160ecad3bc8ba85e981a8034fda53122c1e40920fd9c0490b"
+      "sha256": "adbb76a1db3bed3e3178243c8e6529e746ac633cf9bee48ca11df78912f1689c",
+      "size": 96136276,
+      "sig": "8e98a92a34efafdd7936b58849cef8405cec63566ec26b1d059ee4447e684a1aef644c92f8b2b3195b87ab7adbaea38c67119c2609870f87cc6ec9eef82de909"
     }
   }
 }
