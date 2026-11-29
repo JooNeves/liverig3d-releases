@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.157",
+  "version": "4.9.158",
   "date": "2026-11-29",
-  "notes": "Parede de LED: o que sobra na altura ou na largura vai em módulos mais pequenos da mesma marca e série da biblioteca (ex.: 0,5 × 0,5 m por baixo de colunas de 0,5 × 1 m).",
-  "notesEn": "LED wall: leftover height or width is filled with smaller modules of the same brand and series from the library (e.g. 0.5 × 0.5 m under 0.5 × 1 m columns).",
+  "notes": "Tabelas das folhas editáveis (colunas, linhas, valores), começar na linha e coluna seguinte; zoom mais fino na vista; janelas com outra cor; etiquetas para a mesma marca ou layer; estruturas por baixo dos truss na folha de rigging.",
+  "notesEn": "Editable sheet tables (columns, rows, values), start row and next column; finer view zoom; dialogs in another colour; labels for the same brand or layer; structures under trusses on rigging sheets.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "23a0160bddd73563061973c463b6627fb954beb5d8ec5c83781b22e916740a81",
-      "size": 50302194,
-      "sig": "acf0be13465dd50c9d93f02d63003a8319d6d115864c2a08f908e20849b32e1da0cfe391d1b45adff1073c76c32ddcc70451c1d4602e0618e9994a0d52446a08"
+      "sha256": "66ed0be847dcfa42357bbaf94ef6e7912f9ddb0809d0ba2755b908c07a3a599a",
+      "size": 50329476,
+      "sig": "eff275862f1175d09389c94db1a6fa84fb012f45d92ed40ecacdce3093b82f727e85e1f60bb4ad54cfb7eabfd5d48d4a2936597ddfad57925424007293549c0f"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "4fddb56c44961cf3d914e6d260b8682dd2334906b71b8bf98e549a4429530df8",
-      "size": 96195753,
-      "sig": "c1ad3ed9b8a464a3a06f8a5704263966c8332c766dec4372267ba2eff4b414401b9bf1d81a8358f9a4cc7f4c818ce73153d3a1667c9db296f8a3b3d08750bf06"
+      "sha256": "0ac5bdb9a12e65c7d8e059083d3d5997f9ca3005462475058b3d498b5cf2203d",
+      "size": 96239515,
+      "sig": "005e8a85645a960066254893650c3e716c0ad9ee7a2434b2d3e666d520e8edc7197c3f642328160e9df6590e4d71202075774ace071bce4e03d9edc066cb600f"
     }
   }
 }
