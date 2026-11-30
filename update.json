@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.161",
-  "date": "2026-11-29",
-  "notes": "Lista de motores do Rigging editada como uma folha de cálculo (células, copiar/colar, largura e ordem das colunas); tabelas das folhas sem a contagem e sem o aviso de linhas a mais no PDF; ordem das colunas arrastando os títulos.",
-  "notesEn": "Rigging hoist list edited like a spreadsheet (cells, copy/paste, column width and order); sheet tables without the row count and without the overflow note in the PDF; column order by dragging headers.",
+  "version": "4.9.162",
+  "date": "2026-11-30",
+  "notes": "Carga pontual pergunta os kg e aparece no 3D; lupa nos Layouts; sistema de som Martin Audio (WPL, WPC, WPS, WPM com os quadros, O-Line, TORUS, subs SX) pelas fichas do fabricante.",
+  "notesEn": "Point loads ask for the kg and show in 3D; Layouts magnifier; Martin Audio sound system (WPL, WPC, WPS, WPM with frames, O-Line, TORUS, SX subs) from the manufacturer datasheets.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "cd1afe18ce740ee96af5d81d808a43166c8f9a6b6b2fa6297b52c380a33a426b",
-      "size": 50388108,
-      "sig": "63e8c9ab13572edf152bf179e93cdf9bec723bee3a9bb23bcb2559653ff92ea2f2c039d66472c53d2265354d16a50bec0a512844d0e7f21cb2203f3ef7330c05"
+      "sha256": "ceef43d60f5736deaaaf045764c181b46ea38fdb51ffd91a7be54d37dc7286a6",
+      "size": 50402727,
+      "sig": "ff3bca8af289df0b8d6dbd043cfc22b5bbcb417b3bf9c473a37bcfb38489517bda37908685d41cf4cea71a9345006ceb1938c0a1aaa9352a440f4c6fbb4f960a"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "9e342c90a8ea517a62c09f83f772ee95213a7d46556c984676e701f65b6516a0",
-      "size": 96337032,
-      "sig": "846c230d8ca86ec485bad9427f8f1d96d4a5dd06dd925f9fa7dd94af350044762978148338490797c4e648e8c60dfe5bccd4413738d7e2576d878e7830826d02"
+      "sha256": "f635f698183eff76705b7a8d19d4b26ec18dc66d728e7fe1178d8257310829f0",
+      "size": 96340790,
+      "sig": "e9660165fb390b9a1ffa7f1a602f0dc271250faa44ce1a435b3fbdd089029ba0ce0da8c573733ba2b56dad035ba7d6871acc9784f1a054bcd480dcef54553508"
     }
   }
 }
