@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.162",
+  "version": "4.9.163",
   "date": "2026-11-30",
-  "notes": "Carga pontual pergunta os kg e aparece no 3D; lupa nos Layouts; sistema de som Martin Audio (WPL, WPC, WPS, WPM com os quadros, O-Line, TORUS, subs SX) pelas fichas do fabricante.",
-  "notesEn": "Point loads ask for the kg and show in 3D; Layouts magnifier; Martin Audio sound system (WPL, WPC, WPS, WPM with frames, O-Line, TORUS, SX subs) from the manufacturer datasheets.",
+  "notes": "Importar COLLADA (.dae), como sai do SketchUp: malhas, componentes, cores e unidades do ficheiro.",
+  "notesEn": "COLLADA (.dae) import, as exported by SketchUp: meshes, components, colours and units from the file.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "ceef43d60f5736deaaaf045764c181b46ea38fdb51ffd91a7be54d37dc7286a6",
-      "size": 50402727,
-      "sig": "ff3bca8af289df0b8d6dbd043cfc22b5bbcb417b3bf9c473a37bcfb38489517bda37908685d41cf4cea71a9345006ceb1938c0a1aaa9352a440f4c6fbb4f960a"
+      "sha256": "60757f2a3398aa02f83d3e5c30c0c9e30ed8581a25919cc7b091e7eb1c44acac",
+      "size": 50430846,
+      "sig": "9de5e7aeb0af6dc4a825df7e2e18bcd624c3a9f8c2c12e828b77170b0d827308c845be041398613911835feff6fda4461d1673cf77051bc7216b609dac55a80c"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "f635f698183eff76705b7a8d19d4b26ec18dc66d728e7fe1178d8257310829f0",
-      "size": 96340790,
-      "sig": "e9660165fb390b9a1ffa7f1a602f0dc271250faa44ce1a435b3fbdd089029ba0ce0da8c573733ba2b56dad035ba7d6871acc9784f1a054bcd480dcef54553508"
+      "sha256": "7e017830a2c01c73a70b9b582216761ad63e3a51b554a9ae676599aadaa41266",
+      "size": 96396469,
+      "sig": "75d118bf4bb48142f87b8d3a0bf9e01d3f9784dc6b3ce54ff4b973815f2291517d16bfb59b71c8ebe9127b613cd2edb2536f0f2957cac5bc7439a9a0a5214c01"
     }
   }
 }
