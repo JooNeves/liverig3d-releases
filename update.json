@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.166",
+  "version": "4.9.167",
   "date": "2026-11-30",
-  "notes": "Lupa: botão direito com mover e zoom (arrastar e roda dentro dela), Aproximar/Afastar, Centrar no ponto e o submenu Vista; a lupa isométrica numa vista de cima usa a altura do aparelho mais perto.",
-  "notesEn": "Magnifier: right-click with move and zoom (drag and wheel inside it), zoom in/out, centre on the point and a View submenu; an isometric magnifier on a top view uses the nearest fixture's height.",
+  "notes": "Etiquetas e legendas dos motores com a mesma escala no CAD e nas folhas; fundo de cor nas etiquetas (Ver ▸ Predefinições ▸ Etiquetas e por objeto nas Propriedades).",
+  "notesEn": "Labels and hoist legends at the same scale in CAD and on sheets; label background colour (View ▸ Defaults ▸ Labels and per object in Properties).",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "58b806d506be21619d85845be0fbefa6185f743919d26c6a0fcf50fc72a33d38",
-      "size": 50499776,
-      "sig": "53a75ab051c9ce66b0268b5c274009265db4e94cc032fbb94f1a29d96215d91bbd4af83758a8ffc23a86480f20855277a8b45abf3ee8d94abd52e34674c3bd05"
+      "sha256": "565a3c2625794b74e988f810b330a31240c62d484b68e0b99597e895b831a3dd",
+      "size": 50505001,
+      "sig": "cbb85b4e41392a8aeaf9b146ca640dbeaed7e79a2a0c3941a5fa1babed12aea2a1120d42eb84c348396ca5771e0e3fd4f8d948665f840375f74cf7fe8a43f404"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "2ad26f5467a4877a8689b1d88fa5546d349c1359dd598ade12dcbfba1e93b308",
-      "size": 96491395,
-      "sig": "48d48e98709501e972309c88f8b9667eb4b55744ddfb76506f4987b27616f4dc9cd89db40aa4648c6c7961dbbfc0cc1fc51b195fec788f90578bdb11b146ff06"
+      "sha256": "a9113445d0f180200dd59aab7ca7d02555b32324d0ffc67a27f694880612f055",
+      "size": 96529256,
+      "sig": "3ae76af15d8b62ff75287e032c7a6c9f51774fbb7505b0b594dc65a8804446637235cc0c5612ad640db229928644407cbcb1390b424f9003e0a4527095ffa70b"
     }
   }
 }
