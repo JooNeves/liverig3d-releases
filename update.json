@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.171",
+  "version": "4.9.174",
   "date": "2026-12-01",
-  "notes": "Barra de escala: zero à esquerda, ao centro ou à direita, na vertical, comprimento e quadrados à escolha. Legendas dos motores e etiquetas no mesmo sítio no CAD e nas folhas/PDF. PDF dos layouts com os banzos dos truss da planta.",
-  "notesEn": "Scale bar: zero left, centre or right, vertical, length and square size of your choice. Hoist legends and labels in the same place in CAD and on sheets/PDF. Layout PDFs with the plan-view truss chords.",
+  "notes": "Line array por baixo de truss, pre-rig ou viga cria logo o ponto de amarração no frame (1 ou 2 motores, lembra a última escolha), nos pontos, na lista de motores e nos avisos. Projetores convencionais (halogéneo) na biblioteca, com desenho 3D e de planta, facas do recorte e palas do fresnel/PC nas Propriedades e no simulador. Grupos de quaisquer objetos e etiqueta com o nome e o layer junto ao rato.",
+  "notesEn": "A line array under a truss, pre-rig or beam now creates the hang point on its frame (1 or 2 hoists, last choice remembered), in the points, hoist list and warnings. Conventional (tungsten) fixtures in the library with 3D and plan drawings, profile shutters and fresnel/PC barn doors in Properties and the simulator. Groups of any objects and a name/layer tag next to the mouse.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "12cd3abe6c34955d53f2097050041848bc4f1d9b84c818ae93a11b7eb2874d97",
-      "size": 50526483,
-      "sig": "00bf01f1196e4eeb5577cb88038d09819313a4c2e10672503275075704887a6a70ddef576ad01e0e57fcf6b1a993b82818aa501ecb34e23ebfb3c04783acc50f"
+      "sha256": "197062b573e3da227b7ccfe076acfdfac9a8533980239e16306706c2ea08d483",
+      "size": 50569426,
+      "sig": "d25b1fec9d4e49177dc4b70e06cc1cfecdf3c641bfa11de7c583f6bef6202cac81198c6e839d0ea7b4ca8ee326111cea396d56bef2ae9949fbbf946266f21d0c"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "b6fc0de1c111b2301968c763373150ced043b9e1c74f1f0bdcc8be9733bb773f",
-      "size": 96569098,
-      "sig": "89a06b369d6d86707880d297254e9a4cea2c56ae7fa787f4b4a445e6f1a152eeba91e7c83a7e48372947ef896972fcf7322163c24b31e6285db12dd8b16cc20f"
+      "sha256": "5cd34fd7abc6895b1292cfd6bd19f4cfe33b5bb853bdca514c271bf7e6d15944",
+      "size": 96604934,
+      "sig": "35c8c314f2d0542411fa4e18f19321b733fc86af35ad914a8e811859d9d97aae8ba37fd1459414d132340c91fa090c153f06f510a486351b0e06034de4a4e306"
     }
   }
 }
