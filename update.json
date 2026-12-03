@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.174",
-  "date": "2026-12-01",
-  "notes": "Line array por baixo de truss, pre-rig ou viga cria logo o ponto de amarração no frame (1 ou 2 motores, lembra a última escolha), nos pontos, na lista de motores e nos avisos. Projetores convencionais (halogéneo) na biblioteca, com desenho 3D e de planta, facas do recorte e palas do fresnel/PC nas Propriedades e no simulador. Grupos de quaisquer objetos e etiqueta com o nome e o layer junto ao rato.",
-  "notesEn": "A line array under a truss, pre-rig or beam now creates the hang point on its frame (1 or 2 hoists, last choice remembered), in the points, hoist list and warnings. Conventional (tungsten) fixtures in the library with 3D and plan drawings, profile shutters and fresnel/PC barn doors in Properties and the simulator. Groups of any objects and a name/layer tag next to the mouse.",
+  "version": "4.9.175",
+  "date": "2026-12-03",
+  "notes": "PA com o + para pendurar (motor, 2 motores, steel flex ou bridle); motor com carga pontual. Motores numerados e com a classe do modelo; escolher todos os motores do mesmo modelo. Paredes e sólidos tapam a luz na Simulação e a câmara entra no edifício. Inverter pan e tilt por aparelho. Rever o match do MVR (aparelho, modo, patch, Fixture ID) a qualquer momento. Live sem perder imagens da mesa (cadência certa). Lente acesa como na máquina real. Mais 83 projetores convencionais na biblioteca.",
+  "notesEn": "PA with the + to hang it (hoist, 2 hoists, steel flex or bridle); hoist with point load. Numbered hoists with the class from the model; select all hoists of the same model. Walls and solids block light in the Simulation and the camera can go inside the building. Invert pan and tilt per fixture. Review the MVR match (fixture, mode, patch, Fixture ID) at any time. Live no longer drops console frames (correct cadence). Lit lens like the real fixture. 83 more conventional fixtures in the library.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "197062b573e3da227b7ccfe076acfdfac9a8533980239e16306706c2ea08d483",
-      "size": 50569426,
-      "sig": "d25b1fec9d4e49177dc4b70e06cc1cfecdf3c641bfa11de7c583f6bef6202cac81198c6e839d0ea7b4ca8ee326111cea396d56bef2ae9949fbbf946266f21d0c"
+      "sha256": "99068a1cbac12d26f39040e70a115ea726933761202a89c23e337c39fd8eff8f",
+      "size": 50651514,
+      "sig": "0316d97e71d66587f362d9f558ea3237e1112319fb873950fcef68db1e0d7521204854cb5cd941b7e3acef71325989d9dd8578ca4aa8b5013f793d5e18984208"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "5cd34fd7abc6895b1292cfd6bd19f4cfe33b5bb853bdca514c271bf7e6d15944",
-      "size": 96604934,
-      "sig": "35c8c314f2d0542411fa4e18f19321b733fc86af35ad914a8e811859d9d97aae8ba37fd1459414d132340c91fa090c153f06f510a486351b0e06034de4a4e306"
+      "sha256": "4248001ebfc757e935527a9b3225ec5e302cdeb54e71a7be9a0045a99fd29ccd",
+      "size": 96740862,
+      "sig": "412f984afe68791f3e7ae6774c25c6e9cbe9f43b06a07d0118bd7ea530a754bf167b2dd1eac901968d9415f65ecbf3bd9ffc8dd37e0ddc4d0b726d57321cf504"
     }
   }
 }
