@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.178",
-  "date": "2026-12-03",
-  "notes": "Mais 32 atalhos de teclado de origem (Ctrl+Shift e Ctrl+Alt; Ctrl+I importar, Ctrl+E layouts em PDF, Ctrl+L layers, Ctrl+B biblioteca). Todos se mudam em Ajuda ▸ Atalhos de teclado. Inclui a 4.9.177.",
-  "notesEn": "32 more default keyboard shortcuts (Ctrl+Shift and Ctrl+Alt; Ctrl+I import, Ctrl+E layouts to PDF, Ctrl+L layers, Ctrl+B library). All can be changed in Help ▸ Keyboard shortcuts. Includes 4.9.177.",
+  "version": "4.9.179",
+  "date": "2026-12-04",
+  "notes": "Scenes na janela flutuante; tamanho dos ícones; fundo das vistas preto/branco; logo da LiveRig3D nas folhas (ligar/desligar em Configurar página); nomes dos carimbos editáveis (Informação da produção); cantos redondos em todas as peças dos layouts; molduras transparentes que recortam a vista; cor da legenda igual à do aparelho; caixas de verificação mais visíveis; esta janela de novidades; câmara com a lente no olho, rumo e inclinação, e a câmara fica escolhida ao mudar valores.",
+  "notesEn": "Scenes in the floating window; icon size; black/white view background; LiveRig3D logo on sheets (on/off in Page setup); editable title-block names (Production info); rounded corners on all layout items; transparent frames that clip the view; legend colour matches the fixture; clearer checkboxes; this what's-new window; camera with the lens at the eye, heading and tilt, and the camera stays selected when values change.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "829ff2352e649ac29bd4337691abde21e462be5870f34a5b87710be29008489a",
-      "size": 50697642,
-      "sig": "dd80af7e58d7e5047bcb6661680ea8528ecb732775439c3d779922430f3395941fd2ca5753cba9d95eacf1a342cc5fae326a5ef3b4b4507393c0d311c27c1401"
+      "sha256": "73c8f024fce3ace49bf6bcdc3c0e76489254ed46df746e97ad534c881aabf393",
+      "size": 50713847,
+      "sig": "f46a4c1ead452cdacde3d4a740117ed0c658198ce612cba6219451dd21330837b9c591428ec4147ed38adf9c7328332fec234290290e0bd211b4fcaf19618807"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "b005c96eea8d95c6e45d0945faf872aefeee04c9ff0741ee58dfc43058a7cc1e",
-      "size": 96792795,
-      "sig": "a648e5e0782ee27716773aca00c052bfdc04e1012bfe73f2b0e37489652aac90d7a34e180f9969959a5df5bbb45ef59853e7639021302bf7b1de1e6d75ee0800"
+      "sha256": "29ad8d1545fdb3d1e6505fdcdaafaa444b9ec3ba54a0999ddcd11e3a4fbdf5cc",
+      "size": 96824233,
+      "sig": "0dd90d30fae62e833f9c80367ed1250c670dc8ab61febf674a2732e57fc14cb38115f7a25697f96b9bf3d0f22c4d6d551033dd86db5c493bf1515d7302f9680c"
     }
   }
 }
