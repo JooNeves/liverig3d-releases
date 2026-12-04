@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.179",
+  "version": "4.9.180",
   "date": "2026-12-04",
-  "notes": "Scenes na janela flutuante; tamanho dos ícones; fundo das vistas preto/branco; logo da LiveRig3D nas folhas (ligar/desligar em Configurar página); nomes dos carimbos editáveis (Informação da produção); cantos redondos em todas as peças dos layouts; molduras transparentes que recortam a vista; cor da legenda igual à do aparelho; caixas de verificação mais visíveis; esta janela de novidades; câmara com a lente no olho, rumo e inclinação, e a câmara fica escolhida ao mudar valores.",
-  "notesEn": "Scenes in the floating window; icon size; black/white view background; LiveRig3D logo on sheets (on/off in Page setup); editable title-block names (Production info); rounded corners on all layout items; transparent frames that clip the view; legend colour matches the fixture; clearer checkboxes; this what's-new window; camera with the lens at the eye, heading and tilt, and the camera stays selected when values change.",
+  "notes": "Cada modo lembra a forma das janelas; cada painel tem um pino para recolher sozinho na beira (abre com o rato por cima; o tempo para fechar está em Opções); aba Patch a seguir ao Rigging; o Live fica só para ver, com a ligação à mesa na beira; novo menu Opções ao lado da Ajuda; perfis de configuração (guardar e carregar a forma das janelas, ícones, fundo, tema, língua, atalhos…).",
+  "notesEn": "Each mode remembers its window layout; every panel has a pin to auto-collapse to the edge (opens on hover; the close delay is in Options); a Patch tab after Rigging; Live is view-only, with the console connection on the edge; a new Options menu next to Help; settings profiles (save and load window layouts, icons, background, theme, language, shortcuts…).",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "73c8f024fce3ace49bf6bcdc3c0e76489254ed46df746e97ad534c881aabf393",
-      "size": 50713847,
-      "sig": "f46a4c1ead452cdacde3d4a740117ed0c658198ce612cba6219451dd21330837b9c591428ec4147ed38adf9c7328332fec234290290e0bd211b4fcaf19618807"
+      "sha256": "afea237af955eb4cbc29a8f066a3573b87bd8ae5bf7daa7059cfd26562c5a5db",
+      "size": 50759970,
+      "sig": "336e6dd07e0f299b3f3aa14055c0719e8c5ed376fae21ed01617019519170c787bac87648780975722aea2ea27489071f464f059fa62cbfa641d63d508723b03"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "29ad8d1545fdb3d1e6505fdcdaafaa444b9ec3ba54a0999ddcd11e3a4fbdf5cc",
-      "size": 96824233,
-      "sig": "0dd90d30fae62e833f9c80367ed1250c670dc8ab61febf674a2732e57fc14cb38115f7a25697f96b9bf3d0f22c4d6d551033dd86db5c493bf1515d7302f9680c"
+      "sha256": "dff82f75ef6d87f49987717005413c8c3e10cecac828f80934b1f046e839bc02",
+      "size": 96898681,
+      "sig": "95a74de158a02cb9535de58e9133b4ed67dc3a8339a988d30af9e4da6939bc0fd85ebc55ea8f1ab780b919eda6e2a6ff4a233caf80ad995857714ec590003107"
     }
   }
 }
