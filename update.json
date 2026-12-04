@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.180",
+  "version": "4.9.181",
   "date": "2026-12-04",
-  "notes": "Cada modo lembra a forma das janelas; cada painel tem um pino para recolher sozinho na beira (abre com o rato por cima; o tempo para fechar está em Opções); aba Patch a seguir ao Rigging; o Live fica só para ver, com a ligação à mesa na beira; novo menu Opções ao lado da Ajuda; perfis de configuração (guardar e carregar a forma das janelas, ícones, fundo, tema, língua, atalhos…).",
-  "notesEn": "Each mode remembers its window layout; every panel has a pin to auto-collapse to the edge (opens on hover; the close delay is in Options); a Patch tab after Rigging; Live is view-only, with the console connection on the edge; a new Options menu next to Help; settings profiles (save and load window layouts, icons, background, theme, language, shortcuts…).",
+  "notes": "Mais rápido com desenhos importados pesados (DWG): no Mac o trackpad (dois dedos e beliscar) passa a desenhar uma imagem leve enquanto se mexe e a completa logo que se para; com desenhos muito grandes, a mexer desenha-se a metade da resolução e sem as arestas.",
+  "notesEn": "Faster with heavy imported drawings (DWG): on the Mac the trackpad (two fingers and pinch) now draws a light image while moving and the full one as soon as you stop; with very large drawings, moving draws at half resolution without edges.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "afea237af955eb4cbc29a8f066a3573b87bd8ae5bf7daa7059cfd26562c5a5db",
-      "size": 50759970,
-      "sig": "336e6dd07e0f299b3f3aa14055c0719e8c5ed376fae21ed01617019519170c787bac87648780975722aea2ea27489071f464f059fa62cbfa641d63d508723b03"
+      "sha256": "6a2cf7d1b6ebf9fa78ece65bf01d9e74d14acac1d294594e4d021fafed2a60ec",
+      "size": 50762592,
+      "sig": "019c77480984d7f0b4700678deaf2d37397ec8e993ac48e1e3e5841940a6e92ecef80aa8fdbdf62ae800fbe1f9e9784c2d780be0b18f94886a02cafc6c54b208"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "dff82f75ef6d87f49987717005413c8c3e10cecac828f80934b1f046e839bc02",
-      "size": 96898681,
-      "sig": "95a74de158a02cb9535de58e9133b4ed67dc3a8339a988d30af9e4da6939bc0fd85ebc55ea8f1ab780b919eda6e2a6ff4a233caf80ad995857714ec590003107"
+      "sha256": "169e80db7cb04b5cfaaa6208d3d0f20ae8cf2a56c1ec00a55db32907ff03b4ad",
+      "size": 96901061,
+      "sig": "72b2befd190d9c1262f82e9f137e3600a395ca695a72b9302c145fb168d050ff12ed8184141b92ff059bf30d4c03ef4c1e5e53f9b94ef95e90a60b62639a9407"
     }
   }
 }
