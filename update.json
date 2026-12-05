@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.183",
+  "version": "4.9.185",
   "date": "2026-12-05",
-  "notes": "A atualização recomeça sozinha quando a descarga pára; página inicial com vigas, pre-rigs, truss e palco a alturas diferentes e os motores agarrados; salas editáveis nas Propriedades; bancadas mais altas junto à parede; janela da sala do tamanho do conteúdo; quadros numa linha própria na lista Projeto; rotação na lira = tilt; zoom nos recortes, PC e fresnel; relatório de power visto na app também no Windows.",
-  "notesEn": "Updates restart by themselves when the download stalls; start page with beams, pre-rigs, trusses and stage at different heights and hoists hanging; venues editable from Properties; stands highest at the wall; venue window sized to its content; distribution boards on their own line in the Project list; yoke rotation = tilt; zoom on profiles, PCs and fresnels; power report viewed in the app on Windows too.",
+  "notes": "Exportar MVR; feixes de luz como num palco a sério (translúcidos, riscos de fumo, véu de luz) e modo Palco real; aparelhos em modo HSI já mudam de cor; câmara em vista paralela sem a parede de trás; grelha configurável nas Opções; cada aparelho guarda a saída de power; mudar a escala de layers depois de importar; Patch mais claro; janela flutuante noutro ecrã e em ecrã inteiro; traço mais suave; colunas do Power ordenáveis.",
+  "notesEn": "MVR export; light beams like on a real stage (translucent, haze streaks, light veil) and Real stage mode; fixtures in HSI mode now change colour; parallel-view camera without the back wall; grid settings in Options; each fixture keeps its power output; rescale layers after import; lighter Patch; floating window on another screen and full screen; smoother line art; sortable Power columns.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "d77a1acb8b350dd79196acf8569f61ff9b2782d3a2946b08525e5c5f43349eef",
-      "size": 50918537,
-      "sig": "8a69497fe9bf35094dcefe8e1d87aec0fcc614c42b0aafac5b5350dd01572a29ec5d6bcf0137b1addf157cea3539de78c5ab5fefc3fb3d57a3aff8b35f2c700e"
+      "sha256": "7e9676bb347e7a20e5b392deadd3aa33696ab534f6dc592934b02e1fd1bb0605",
+      "size": 50980994,
+      "sig": "6e503b94f4c5f47e301e6652a8b42c4e7e65f6ac2fcae29171923d2a0247bfb81697bef6080d4c0416e429ecbf7f40453236b9c596953827d3ca51b02bcb5a07"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "2d15e155ffea73e6f04ffce192cade5e9027f2fa9abeed85d5cf5f7436bed448",
-      "size": 97193956,
-      "sig": "a8671a566e29495387ca289c9a86e57e63cf28b36feedbf985ec83b9ae7e051073c27862d190f6a24d55d8f9a8e1c75e56f6ce1620fe069431cc68b25d07560f"
+      "sha256": "612d82e742b3fc1211de0d7afe8b2f757898fd4095840f3e83e071cdeb1e28d4",
+      "size": 97263911,
+      "sig": "909701812c45947f142496822ee52411a71ccce2998dc0d36008a176132a1bedddd2bc20f2df1e7bc3504492b4c48d38f7d367b6d42b4ced094b6473473dd80f"
     }
   }
 }
