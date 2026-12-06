@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.186",
+  "version": "4.9.187",
   "date": "2026-12-06",
-  "notes": "Simulação: andar pela escolha um a um (◀ Anterior / Seguinte ▶ / Todos, Ctrl+setas); ecrãs LED sem fonte mostram a mira técnica com o nome do evento e a resolução; aparelhos com facas motorizadas sem as facas físicas; aviso quando o GDTF traz os valores por omissão e correção pela ficha do fabricante (Leding Razer 440); feixes sem grão junto ao teto.",
-  "notesEn": "Simulation: step through the selection one by one (◀ Previous / Next ▶ / All, Ctrl+arrows); LED screens without a source show a test pattern with the event name and resolution; motorised-shutter fixtures no longer show physical shutters; warning when the GDTF has default values and correction from the manufacturer's sheet (Leding Razer 440); beams without grain near the roof.",
+  "notes": "Mira técnica com três desenhos à escolha (ecrã colorido, painéis numerados, grelha de píxeis); ecrãs LED com a barra de suspensão do fabricante e a descida em steel flex; paredes LED no chão com a estrutura e o lastro do fabricante; esquinas e box corners de truss com o peso pelas vias; torres de ground support (sleeve, top, base, estabilizadores) com a carga máxima.",
+  "notesEn": "Test card with three designs to choose from (coloured screen, numbered panels, pixel grid); LED screens with the manufacturer's hanging bar and a steel flex drop; ground-stacked LED walls with the manufacturer's structure and ballast; truss corners and box corners weighted by ways; ground support towers (sleeve, top, base, outriggers) with the maximum load.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "ba0d15c36e096c1435fcd78fab7eed6b6aabee712582c982ca263e9478f7bb4a",
-      "size": 51018211,
-      "sig": "18ec5fa1660fff70257f466ca5b90ac0de5376d92f6c101028e83141b0a487d08c6def64f46532de04494d6ea17b4d301dea12c38e2391445fcd7ef7f3aa6f04"
+      "sha256": "9a9122889a06b4d55ac5af35d14f585d00542c28e728f9a1766f48d59fafb89f",
+      "size": 51114742,
+      "sig": "270a05a3de8684dc11d552f44ba4dd1fd9257787833491f50c341694db717d8e19a10c743cac1f76330604009964f752f9941ca496e16bdded74dc2e3ef1b003"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "0c2fc9322d015d1db1472ba5eaca2d196e5416d00cfa134881ef3a29d2782c9a",
-      "size": 97316702,
-      "sig": "c1f1156c751498d665531d587d781a5cb62e2f4a16b3d30ff0524deb71f4b68770a80a057a8d13b1f3748cf593b0828b3057ab25779a0ef05277f563761f430f"
+      "sha256": "1405d052ff7cc36b5520683f85c9bceb2bbbfd9ab5553f076cb6d97977ce1544",
+      "size": 97501138,
+      "sig": "4c610e18706a33f7d0c818c589c7e291f716a8ca89a29670a1caad4bf8815e03a54560ffc78faef5ee0dfcb3014e154270f93cb48d56ba95a7f97eba0a275506"
     }
   }
 }
