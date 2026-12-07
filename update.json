@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.189",
-  "date": "2026-12-06",
-  "notes": "Passos de montagem dos fabricantes (torres, ground stack, LED, box corners, truss) nas Propriedades e numa tabela dos Layouts; avisos da torre sozinha; a torre leva a carga ao chão e um apoio a levantar dá aviso; Power pela ordem dos truss; ecrãs LED em socapex ou trifásico.",
-  "notesEn": "Manufacturer assembly steps (towers, ground stack, LED, box corners, truss) in Properties and in a Layouts table; stand-alone tower warnings; towers carry their load to the ground and a support in uplift gives a warning; Power in truss order; LED screens on socapex or three-phase.",
+  "version": "4.9.190",
+  "date": "2026-12-07",
+  "notes": "Ecrãs LED: esquema de power (circuitos de 16 A, fases) e de sinal (portas do processador), visto de trás, na horizontal, ou desenhado à mão; PDF. Mira na face do ecrã no 3D. Grelha com centro X/Y/Z nas Opções. Grupos da Simulação por modelo ao pôr aparelhos. Abertura do feixe usada no simulador nas Propriedades. Simulação mais leve quando só o fumo se mexe. Robe: o obturador Open/Close já acende.",
+  "notesEn": "LED screens: power layout (16 A circuits, phases) and signal layout (processor ports), seen from the rear, horizontal, or drawn by hand; PDF. Test card on the screen face in 3D. Grid with X/Y/Z centre in Options. Simulation groups by model when placing fixtures. Beam angle used by the simulator shown in Properties. Lighter simulation when only the haze moves. Robe: the Open/Close shutter now lights up.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "eeea747922ec55aa1f7e8896131ddbea34001759b604a7557166fb7130a6ff96",
-      "size": 51157235,
-      "sig": "b73991dd7d004f692a956c3bd7a594a9f4cf5a17c3f3b9752436a6e9e6927fe0aa0bc8a5715c47f8337181b6b7d33c88f4187ba95e170eaf0129e4de3c1eb106"
+      "sha256": "1e0781df73e790d3fbdf78e6d0fb71814f2d8cf94a2540c6daa2e745c76d9ba5",
+      "size": 51247177,
+      "sig": "6011872ce047b2ac7ef1feb0c131aa25d56e9e9a58071601d966ce504fbdec4a81c13aaa950b0b59cd963dfc6d77d71afdf548955a9152738663508ef1e85e06"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "bd3fa320e07511834d05cc29586deffabdcd13dbf352575ae54b39674c38e497",
-      "size": 97522327,
-      "sig": "887a3e27eb6043c42945edf15eb0846a71ebe3ecf94616fc6118df8b28fc4a60593b1b203f130aaf40d59da98285540b2d97b270be5cf2243e165195cd64eb08"
+      "sha256": "416a9946928491038018e8d688fa3291b3d4e35bbb4dd523a160ca2b7741719f",
+      "size": 97682018,
+      "sig": "e9ca23f4c9f8193e7028c8b81ad2de5da76198ba72df61da39ab175e560f0db623994ea59f35687c2ced03f7c86c985529f159e13544336d530d44994c1a1504"
     }
   }
 }
