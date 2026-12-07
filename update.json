@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.190",
+  "version": "4.9.191",
   "date": "2026-12-07",
-  "notes": "Ecrãs LED: esquema de power (circuitos de 16 A, fases) e de sinal (portas do processador), visto de trás, na horizontal, ou desenhado à mão; PDF. Mira na face do ecrã no 3D. Grelha com centro X/Y/Z nas Opções. Grupos da Simulação por modelo ao pôr aparelhos. Abertura do feixe usada no simulador nas Propriedades. Simulação mais leve quando só o fumo se mexe. Robe: o obturador Open/Close já acende.",
-  "notesEn": "LED screens: power layout (16 A circuits, phases) and signal layout (processor ports), seen from the rear, horizontal, or drawn by hand; PDF. Test card on the screen face in 3D. Grid with X/Y/Z centre in Options. Simulation groups by model when placing fixtures. Beam angle used by the simulator shown in Properties. Lighter simulation when only the haze moves. Robe: the Open/Close shutter now lights up.",
+  "notes": "Simulação e Live separados: o que se faz na Simulação fica na Simulação e o que vem da mesa fica no Live; só os modos de simulação (fumo e ambiente) passam de um para o outro. Ligação local à ShowIA (só neste computador, 127.0.0.1): a ShowIA pode ler o projeto aberto e ligar a receção do Live.",
+  "notesEn": "Simulation and Live kept apart: what you do in Simulation stays there and the console values stay in Live; only the simulation modes (haze and ambience) are shared. Local link for ShowIA (this computer only, 127.0.0.1): ShowIA can read the open project and turn Live reception on.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "1e0781df73e790d3fbdf78e6d0fb71814f2d8cf94a2540c6daa2e745c76d9ba5",
-      "size": 51247177,
-      "sig": "6011872ce047b2ac7ef1feb0c131aa25d56e9e9a58071601d966ce504fbdec4a81c13aaa950b0b59cd963dfc6d77d71afdf548955a9152738663508ef1e85e06"
+      "sha256": "292203662865394751e2d163c8b47edc6db97b06f6e7c97ed67d991d1a252e60",
+      "size": 51259540,
+      "sig": "0045d99d8c38a762d1633ef94f035ef72f3f41fc35a8a838b588ea7db2cf9b57dc359483472b83a66e510ebb69127a1b96e7ea14f6473576a1aaf560a4214504"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "416a9946928491038018e8d688fa3291b3d4e35bbb4dd523a160ca2b7741719f",
-      "size": 97682018,
-      "sig": "e9ca23f4c9f8193e7028c8b81ad2de5da76198ba72df61da39ab175e560f0db623994ea59f35687c2ced03f7c86c985529f159e13544336d530d44994c1a1504"
+      "sha256": "8edb8ea785cbcb5148e11111746e90dc0c094de940b78e73c7905ddda13e51ed",
+      "size": 97684741,
+      "sig": "bb2ef98ecfdc76ed0f2a0ceea2342b0290fa6a5b78ba730c638b83420b3b4bb88b09c5f21a250ec133e1c5872077785569dc325ed7c10e3d74790ce9ce982801"
     }
   }
 }
