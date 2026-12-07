@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.193",
+  "version": "4.9.194",
   "date": "2026-12-07",
-  "notes": "Dados dos fabricantes com fonte: pesos dos motores CM Lodestar D8+ e das correntes pelo manual, Kinesys Apex 500 Servo, resolução e consumo de painéis LED (Unilumin Upad IV, Leyard CLO/CLM, INFiLED AR3.9), Martin Audio TORUS T820, WPC e SXH218, notas das torres Eurotruss e Global Truss. Média dos motores sem peso: 32 kg (500 kg) e 52 kg (1000 kg).",
-  "notesEn": "Manufacturer data with sources: CM Lodestar D8+ hoist and chain weights from the manual, Kinesys Apex 500 Servo, LED panel resolution and power (Unilumin Upad IV, Leyard CLO/CLM, INFiLED AR3.9), Martin Audio TORUS T820, WPC and SXH218, notes on Eurotruss and Global Truss towers. Average for hoists without weight: 32 kg (500 kg) and 52 kg (1000 kg).",
+  "notes": "Torres de ground support e de rigging de todas as marcas (Prolyte, LITEC, Eurotruss, Global Truss, Tomcat, James Thomas, Milos) desenhadas peça a peça pelas fichas: base, estabilizadores, dobradiças, sleeve block, top e motor. O painel Modos de simulação recolhe com o pino e só aparece na Simulação e no Live.",
+  "notesEn": "Ground-support and rigging towers of every brand (Prolyte, LITEC, Eurotruss, Global Truss, Tomcat, James Thomas, Milos) drawn part by part from the datasheets: base, outriggers, hinges, sleeve block, top and hoist. The Simulation modes panel collapses with the pin and only shows in Simulation and Live.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "8fade1d67d4d1cef0d27c9fc9aeca76db5a984ed2de19e74d53dc01d47266903",
-      "size": 51276097,
-      "sig": "9cd95289ea78c351493c73b001bff92136f436cffd77707599380111d91d23b6609aec04c1535ad94467af7d04adabcbda8cafe355a2c33272b227f7a9082908"
+      "sha256": "1c7cb1df26df6f593cbcfc1aff17cffcaa199dc67f1d9741af786c103454e3d6",
+      "size": 51328009,
+      "sig": "418c9744de14db2b73de528b3bd70dad2486be8139a645d10b6c8ff24923a5594e4a11123a51881f8025ec0fcc12ebdbdf4c2ede92e5ebea7e4f38ee2bb62c05"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "1601eb39e20459c6f6745b228fe4d83f6d21fadc14d776a81d161486f6872cf3",
-      "size": 97730432,
-      "sig": "017bb321f7821e660556fdb6103cc1ebb8dd308c32023abd38f03388a46394ef048ab5027d4e99e2cab60f4377ff388a7c50c03bdc3382cfa0816f5661929d0c"
+      "sha256": "bf2f7b0ef7e41bbb17227bf06fa4a7bc63182b31cbbe944c1b1b48962175180e",
+      "size": 97831773,
+      "sig": "d3c286a6d4252dc8754b102c5155992ed00e7ee9b5cf74a821a11631da9f12ba6058470ae787a2a9a8287a02b464118984b8535a77577d27e80020886c32db05"
     }
   }
 }
