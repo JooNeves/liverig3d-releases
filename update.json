@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.196",
+  "version": "4.9.197",
   "date": "2026-12-08",
-  "notes": "Torres de andaime do palco e de delay (ADAPT/Layher) com vigas treliçadas em cima e em baixo, diagonais em X e IBC em cima de chapas; a do palco com um vão a mais atrás e vigas para o PA no topo, editáveis nas Propriedades. Nomes dos campos do carimbo editáveis nos Layouts. Editor de GDTF: canais, ranges DMX e o que faz cada valor, gravado com outra marca e nome na biblioteca.",
-  "notesEn": "Stage and delay scaffold towers (ADAPT/Layher) with lattice beams top and bottom, X bracing and IBCs on plates; the stage tower has an extra rear bay and PA beams on top, editable in Properties. Title block field names editable in Layouts. GDTF editor: channels, DMX ranges and what each value does, saved under another brand and name in the library.",
+  "notes": "Truss folding: pasta \"Folding\" na Biblioteca ▸ Truss com os modelos dobráveis de todas as marcas; novos Global Truss F52 Folding e F102 Folding e Litec MyT Virtue, com as tabelas de carga dos fabricantes.",
+  "notesEn": "Folding truss: \"Folding\" folder in Library ▸ Truss with the folding models of every brand; new Global Truss F52 Folding and F102 Folding and Litec MyT Virtue, with the manufacturers' load tables.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "18783ad8cbd1c31c335f1b2edc658e57caffab9d46294922383a54bc3dafa85a",
-      "size": 51431684,
-      "sig": "1dfb2e9a58b30255bfeea9bdb01bb5a2eb7c23ccc1999d8b1fd8c8e5e4228ca4edd873e14f05a899a4ea013b6e2e683811763c2b9cd1cc7eb47f6b744654f90b"
+      "sha256": "9b37f09fe1423ade37d2f1592df391df49b1c6c93449728c5dadd2e19a105065",
+      "size": 51434187,
+      "sig": "bea1ac6f68c9f0c9b26850db5495392eb85f1ded47badc3bf6218422c6580e3ef3c39e750bd1fb09095b5faae833b2d60871961c016ec0bdaf48fff2dc068606"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "4f6159b914ca28327ca3e0d496fa3439a672aebc0e9cae13862408ac97763b55",
-      "size": 97988396,
-      "sig": "80300ad230c9dc3e25cc503e59b59d0c859567a1d0e3216b7103e18c7b1cdaecd6b1ed634182d3a1e303550032159004dc07f890261758fd766c5598f38c2b08"
+      "sha256": "3c8233b83541fcaaf36d51bc302b2510fef77d1df92d29edc9fa203071643f31",
+      "size": 98006865,
+      "sig": "7e3bff5bb8ab8885d99847484c312284195d2a73e369fe0693ed04b3ae27696587c177cfd0f15a893d20e1d0f39358f0f89d7a33c2463481582c669cd7ecea0a"
     }
   }
 }
