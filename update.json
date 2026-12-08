@@ -1,25 +1,25 @@
 {
-  "format": "rigcalc-updates",
-  "version": "4.9.197",
-  "date": "2026-12-08",
-  "notes": "Truss folding: pasta \"Folding\" na Biblioteca ▸ Truss com os modelos dobráveis de todas as marcas; novos Global Truss F52 Folding e F102 Folding e Litec MyT Virtue, com as tabelas de carga dos fabricantes.",
-  "notesEn": "Folding truss: \"Folding\" folder in Library ▸ Truss with the folding models of every brand; new Global Truss F52 Folding and F102 Folding and Litec MyT Virtue, with the manufacturers' load tables.",
-  "downloads": {
-    "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-    "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
+ "format": "rigcalc-updates",
+ "version": "4.9.198",
+ "date": "2026-12-08",
+ "notes": "MVR do Capture: os GDTF \"de marcação\" (só Dimmer1, Dimmer2…) já não contam como o aparelho a sério — a app procura o original na Biblioteca e na GDTF Share. Novo: procurar aparelhos pela mesma ordem de canais (\"Por canais\") ao importar e ao rever o MVR.",
+ "notesEn": "Capture MVR: placeholder GDTFs (only Dimmer1, Dimmer2…) no longer count as the real fixture — the app looks for the original in the Library and GDTF Share. New: find fixtures with the same channel order (\"By channels\") when importing and reviewing an MVR.",
+ "downloads": {
+  "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
+  "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
+ },
+ "packages": {
+  "windows": {
+   "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
+   "sha256": "ebc407ca27022f85cae7aff29dcb470623e7ef420f022a91854a1746109d6b89",
+   "size": 51446607,
+   "sig": "8d5e247fd1fa049aaf8d901b1130c1fce650eb55dfe8d0629fbc6299cbf7ef85d874edbae0494813d0ffdeafab6d546c1e93b211a19c48d4c168ad232db8ae0e"
   },
-  "packages": {
-    "windows": {
-      "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "9b37f09fe1423ade37d2f1592df391df49b1c6c93449728c5dadd2e19a105065",
-      "size": 51434187,
-      "sig": "bea1ac6f68c9f0c9b26850db5495392eb85f1ded47badc3bf6218422c6580e3ef3c39e750bd1fb09095b5faae833b2d60871961c016ec0bdaf48fff2dc068606"
-    },
-    "mac": {
-      "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "3c8233b83541fcaaf36d51bc302b2510fef77d1df92d29edc9fa203071643f31",
-      "size": 98006865,
-      "sig": "7e3bff5bb8ab8885d99847484c312284195d2a73e369fe0693ed04b3ae27696587c177cfd0f15a893d20e1d0f39358f0f89d7a33c2463481582c669cd7ecea0a"
-    }
+  "mac": {
+   "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
+   "sha256": "264359f479a59b8efc9aab7c02934ee50b3b7c09a26e8d1f94e24a4dc1c18b41",
+   "size": 98009611,
+   "sig": "7b952a04638e4168753048c7cec0d81943b514a88b55ac00af25c3a549ea454b813e4edbd93f9c42adf06ad004ea42d566d0867d06cdcb03aef028b38ecc5802"
   }
+ }
 }
