@@ -1,9 +1,9 @@
 {
  "format": "rigcalc-updates",
- "version": "4.9.200",
+ "version": "4.9.204",
  "date": "2026-12-09",
- "notes": "Editor de aparelhos novo, como numa consola: canais, funções (DMX e % ligados, barra DMX), conjuntos e rodas de cores e de gobos, todos os atributos da norma GDTF, pré-visualização e avisos. Criar um aparelho à mão, ou a partir do manual (PDF ou texto) ou de um tipo de aparelho da grandMA2 ou da grandMA3 (XML): Biblioteca ▸ GDTF.",
- "notesEn": "New fixture editor, console-style: channels, functions (linked DMX and %, DMX bar), sets and colour and gobo wheels, all GDTF standard attributes, preview and warnings. Create a fixture by hand, or from a manual (PDF or text) or a grandMA2 or grandMA3 fixture type (XML): Library ▸ GDTF.",
+ "notes": "Criar aparelhos com um assistente de 4 passos (do manual, com IA, a partir de um existente, do zero ou da MA2/MA3), testar no aparelho a sério por Art-Net/sACN, peças prontas, presets automáticos, canais virtuais e modelo 3D próprio. Simulação com pixel all / pixel por pixel e grelha dos pixéis; aparelho composto. Editor de aparelhos com fader de teste, tipos de corpo e canais por pixel; Shutter, Íris, Frost, Prisma, Zoom e Focus separados. Separadores dos painéis na beira mais fáceis de apanhar. O texto x0 y0 z0 da origem já não fica enorme ao aproximar.",
+ "notesEn": "Create fixtures with a 4-step wizard (from the manual, with AI, from an existing one, from scratch or from MA2/MA3), test on the real fixture over Art-Net/sACN, ready-made blocks, automatic presets, virtual channels and own 3D model. Simulation with pixel all / pixel by pixel and the pixel grid; composite fixture. Fixture editor with a test fader, body types and per-pixel channels; Shutter, Iris, Frost, Prism, Zoom and Focus apart. Edge panel tabs easier to grab. The origin x0 y0 z0 label no longer grows huge when zoomed in.",
  "downloads": {
   "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
   "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
  "packages": {
   "windows": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-   "sha256": "ffa570e2ebe29720b0a0a510ed6bc08739c375a8f46ea64b577d86dfad05bbae",
-   "size": 51720845,
-   "sig": "e392637285546cf28fcdddca34b0535bbb1c570087e6622d175640d22002dd5eb2d334f91ef2180d1a3e7f5336e50553d1c957ee523dd960e6568fb592dd3b03"
+   "sha256": "e02e853b76634e0c6fa3f5ddb141d10f20cd55cb6b1448abf5bd2b078244e270",
+   "size": 51948468,
+   "sig": "cf0f70e937d50cf2eded4f18e3fab6c79e30e0b7d0c0d690027eed087873768ffcd7f2c41228c5fd1809e060310e07b49119570456d77e26f457a1d5375a980d"
   },
   "mac": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-   "sha256": "60ecc6df6ff8c737686823c550e3d1e94e5b1a333491efaa401b9821676dec52",
-   "size": 98464803,
-   "sig": "77e7ef5d85c5d33b8b0a1365bcd9aeaa10d73f6b9a41d9701e93c743d43cd61ab26c2b4ca6745ccb6d1073ddb137df62a3e4aac0bc6a11359ec1b3a25fe3e50a"
+   "sha256": "80bc13369e0068cc7b4ad7869f9e30f11eec24b89c5905b95cdbefac2452678c",
+   "size": 98860939,
+   "sig": "1ed5df687953185f2e7c900b14b20eac4b0891616ab902fa554398c7a08a554aeb282f5c71b0c0675294d365eddd0ec1f6b895c357433daedeefdb5a8bd20c0a"
   }
  }
 }
