@@ -1,9 +1,9 @@
 {
  "format": "rigcalc-updates",
- "version": "4.9.199",
+ "version": "4.9.200",
  "date": "2026-12-09",
- "notes": "Procurar por canais (MVR): além da biblioteca, mostra os aparelhos da GDTF Share com o mesmo número de canais, por marca (a do MVR primeiro), e descarrega o escolhido. Botões \"Procurar online\" (GDTF Share e sites dos fabricantes) e \"Ver a ordem dos canais\" (descarrega até 30 candidatos e compara canal a canal). GDTF só com Dummy também conta como de marcação.",
- "notesEn": "Search by channels (MVR): besides the library, shows GDTF Share fixtures with the same channel count, by brand (the MVR brand first), and downloads the one you pick. Buttons \"Search online\" (GDTF Share and manufacturer sites) and \"Check the channel order\" (downloads up to 30 candidates and compares channel by channel). Dummy-only GDTF also counts as a placeholder.",
+ "notes": "Editor de aparelhos novo, como numa consola: canais, funções (DMX e % ligados, barra DMX), conjuntos e rodas de cores e de gobos, todos os atributos da norma GDTF, pré-visualização e avisos. Criar um aparelho à mão, ou a partir do manual (PDF ou texto) ou de um tipo de aparelho da grandMA2 ou da grandMA3 (XML): Biblioteca ▸ GDTF.",
+ "notesEn": "New fixture editor, console-style: channels, functions (linked DMX and %, DMX bar), sets and colour and gobo wheels, all GDTF standard attributes, preview and warnings. Create a fixture by hand, or from a manual (PDF or text) or a grandMA2 or grandMA3 fixture type (XML): Library ▸ GDTF.",
  "downloads": {
   "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
   "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
  "packages": {
   "windows": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-   "sha256": "58bf226e2c23d6072b8555c4ad8b208ba3d6f3f7cdd6559c577df330a99984bf",
-   "size": 51470845,
-   "sig": "68e151df601bd4796a25694c6df49950fd0e7b6451bfc7f07ca878dec6e23921650661ba58f9d912ac965751dbe814cb14c16ca6ab3709d57c14e5b1563fd505"
+   "sha256": "ffa570e2ebe29720b0a0a510ed6bc08739c375a8f46ea64b577d86dfad05bbae",
+   "size": 51720845,
+   "sig": "e392637285546cf28fcdddca34b0535bbb1c570087e6622d175640d22002dd5eb2d334f91ef2180d1a3e7f5336e50553d1c957ee523dd960e6568fb592dd3b03"
   },
   "mac": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-   "sha256": "fb8af5f0d1ffcf9df405d1d482efcb36e9a178efe17bde1b10d0e44a01a597a3",
-   "size": 98061853,
-   "sig": "9fee2ca29fa2c22b70b8f7af70fd038f93065f2f6f6e040b2fcc7a95814f8323a63cd5bde76a6ead38b6634068c8d2bd819f2be64434a10b165ad7badd36f502"
+   "sha256": "60ecc6df6ff8c737686823c550e3d1e94e5b1a333491efaa401b9821676dec52",
+   "size": 98464803,
+   "sig": "77e7ef5d85c5d33b8b0a1365bcd9aeaa10d73f6b9a41d9701e93c743d43cd61ab26c2b4ca6745ccb6d1073ddb137df62a3e4aac0bc6a11359ec1b3a25fe3e50a"
   }
  }
 }
