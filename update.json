@@ -1,9 +1,9 @@
 {
  "format": "rigcalc-updates",
- "version": "4.9.205",
+ "version": "4.9.206",
  "date": "2026-12-10",
- "notes": "Vigas do PA no palco ao centro do 1.º e do 3.º vão, por cima do último tubo. Converter em viga trata vários desenhos escolhidos de uma vez e arcos de pé (as pernas ficam no desenho). Motores também nos truss paralelos por baixo de uma viga. Eixos X/Y/Z ao mover a origem; o elemento vê-se enquanto se move. Favoritos divididos por tipo. Fixture copiado prende-se ao truss onde se cola. Painéis Uniview UR4.8 e Gloshine ZS 6.9 na biblioteca.",
- "notesEn": "Stage PA beams at the centre of the 1st and 3rd bays, on top of the last tube. Convert to beam handles several selected drawings at once and upright arches (legs stay in the drawing). Hoists also on parallel trusses under a beam. X/Y/Z axes while moving the origin; the element shows while it moves. Favourites grouped by type. A copied fixture clamps to the truss where it is pasted. Uniview UR4.8 and Gloshine ZS 6.9 panels in the library.",
+ "notes": "A janela de seleção escolhe os fixtures pela ordem do arrasto (da esquerda para a direita, ou ao contrário) e o Distribuir segue essa ordem. Com ↑/↓ na ferramenta Fixture os aparelhos do outro lado do truss ficam em marca d'água. Vigas do PA no palco ao centro do 1.º e do 3.º vão, por cima do último tubo. Converter em viga trata vários desenhos escolhidos de uma vez e arcos de pé (as pernas ficam no desenho). Motores também nos truss paralelos por baixo de uma viga. Eixos X/Y/Z ao mover a origem; o elemento vê-se enquanto se move. Favoritos divididos por tipo. Fixture copiado prende-se ao truss onde se cola. Painéis Uniview UR4.8 e Gloshine ZS 6.9 na biblioteca.",
+ "notesEn": "Window selection picks fixtures in drag order (left to right, or the other way) and Distribute follows it. With ↑/↓ in the Fixture tool the fixtures on the other side of the truss are shown as a watermark. Stage PA beams at the centre of the 1st and 3rd bays, on top of the last tube. Convert to beam handles several selected drawings at once and upright arches (legs stay in the drawing). Hoists also on parallel trusses under a beam. X/Y/Z axes while moving the origin; the element shows while it moves. Favourites grouped by type. A copied fixture clamps to the truss where it is pasted. Uniview UR4.8 and Gloshine ZS 6.9 panels in the library.",
  "downloads": {
   "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
   "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
  "packages": {
   "windows": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-   "sha256": "ed56151d3287b21382cc4dd2967692eb8844e5ed30497b8f90976b6661c45e7c",
-   "size": 51966852,
-   "sig": "4f21624c673910a47b9f368c0c2dae153af26effbeb5855f1fc46cfb014bce656bd00a3bf2019519d77bdb7280c9e83061a100f5041d48775735b550b86d4708"
+   "sha256": "0021a94cae4563c41d34768f1a68a36e657030facefd4eb9e8f139bfec2c370d",
+   "size": 51975126,
+   "sig": "22041f0b2da360b7762821650fe4d0d56fca76ae783fc58c6ce520000e7208efa4f969293ebed2847254443fe7b7ccf52e096eaed2406266c12ebd7dbe59af00"
   },
   "mac": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-   "sha256": "c064824993616807dcfb3c443f9fdd59396eaab38bd2d35ddb87ebee9ab0fccf",
-   "size": 98891629,
-   "sig": "376e387d909f852e4b482d6f265167fc9280cc2a631ab3545986e572892c867d1b3c185f253cac2b5f22f404e5b61de0b63d1654c056d11698d4f7e6dfb7a00b"
+   "sha256": "037d22fbc01615070d886e19d34fcd125e281a7822e9e4482ec1c3f374b500bc",
+   "size": 98895526,
+   "sig": "9789461a9b8eeb8c3caa6382cdf6b6889830b53ff6216f5f3b9ad883ef9b846652fd3df7faaf78b40563ea7598a47f5b45a74e6edd5507b340ae4e78f6b3e908"
   }
  }
 }
