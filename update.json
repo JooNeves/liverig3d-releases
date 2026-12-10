@@ -1,9 +1,9 @@
 {
  "format": "rigcalc-updates",
- "version": "4.9.204",
- "date": "2026-12-09",
- "notes": "Criar aparelhos com um assistente de 4 passos (do manual, com IA, a partir de um existente, do zero ou da MA2/MA3), testar no aparelho a sério por Art-Net/sACN, peças prontas, presets automáticos, canais virtuais e modelo 3D próprio. Simulação com pixel all / pixel por pixel e grelha dos pixéis; aparelho composto. Editor de aparelhos com fader de teste, tipos de corpo e canais por pixel; Shutter, Íris, Frost, Prisma, Zoom e Focus separados. Separadores dos painéis na beira mais fáceis de apanhar. O texto x0 y0 z0 da origem já não fica enorme ao aproximar.",
- "notesEn": "Create fixtures with a 4-step wizard (from the manual, with AI, from an existing one, from scratch or from MA2/MA3), test on the real fixture over Art-Net/sACN, ready-made blocks, automatic presets, virtual channels and own 3D model. Simulation with pixel all / pixel by pixel and the pixel grid; composite fixture. Fixture editor with a test fader, body types and per-pixel channels; Shutter, Iris, Frost, Prism, Zoom and Focus apart. Edge panel tabs easier to grab. The origin x0 y0 z0 label no longer grows huge when zoomed in.",
+ "version": "4.9.205",
+ "date": "2026-12-10",
+ "notes": "Vigas do PA no palco ao centro do 1.º e do 3.º vão, por cima do último tubo. Converter em viga trata vários desenhos escolhidos de uma vez e arcos de pé (as pernas ficam no desenho). Motores também nos truss paralelos por baixo de uma viga. Eixos X/Y/Z ao mover a origem; o elemento vê-se enquanto se move. Favoritos divididos por tipo. Fixture copiado prende-se ao truss onde se cola. Painéis Uniview UR4.8 e Gloshine ZS 6.9 na biblioteca.",
+ "notesEn": "Stage PA beams at the centre of the 1st and 3rd bays, on top of the last tube. Convert to beam handles several selected drawings at once and upright arches (legs stay in the drawing). Hoists also on parallel trusses under a beam. X/Y/Z axes while moving the origin; the element shows while it moves. Favourites grouped by type. A copied fixture clamps to the truss where it is pasted. Uniview UR4.8 and Gloshine ZS 6.9 panels in the library.",
  "downloads": {
   "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
   "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
  "packages": {
   "windows": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-   "sha256": "e02e853b76634e0c6fa3f5ddb141d10f20cd55cb6b1448abf5bd2b078244e270",
-   "size": 51948468,
-   "sig": "cf0f70e937d50cf2eded4f18e3fab6c79e30e0b7d0c0d690027eed087873768ffcd7f2c41228c5fd1809e060310e07b49119570456d77e26f457a1d5375a980d"
+   "sha256": "ed56151d3287b21382cc4dd2967692eb8844e5ed30497b8f90976b6661c45e7c",
+   "size": 51966852,
+   "sig": "4f21624c673910a47b9f368c0c2dae153af26effbeb5855f1fc46cfb014bce656bd00a3bf2019519d77bdb7280c9e83061a100f5041d48775735b550b86d4708"
   },
   "mac": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-   "sha256": "80bc13369e0068cc7b4ad7869f9e30f11eec24b89c5905b95cdbefac2452678c",
-   "size": 98860939,
-   "sig": "1ed5df687953185f2e7c900b14b20eac4b0891616ab902fa554398c7a08a554aeb282f5c71b0c0675294d365eddd0ec1f6b895c357433daedeefdb5a8bd20c0a"
+   "sha256": "c064824993616807dcfb3c443f9fdd59396eaab38bd2d35ddb87ebee9ab0fccf",
+   "size": 98891629,
+   "sig": "376e387d909f852e4b482d6f265167fc9280cc2a631ab3545986e572892c867d1b3c185f253cac2b5f22f404e5b61de0b63d1654c056d11698d4f7e6dfb7a00b"
   }
  }
 }
