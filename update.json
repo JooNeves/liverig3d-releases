@@ -1,9 +1,9 @@
 {
  "format": "rigcalc-updates",
- "version": "4.9.206",
- "date": "2026-12-10",
- "notes": "A janela de seleção escolhe os fixtures pela ordem do arrasto (da esquerda para a direita, ou ao contrário) e o Distribuir segue essa ordem. Com ↑/↓ na ferramenta Fixture os aparelhos do outro lado do truss ficam em marca d'água. Vigas do PA no palco ao centro do 1.º e do 3.º vão, por cima do último tubo. Converter em viga trata vários desenhos escolhidos de uma vez e arcos de pé (as pernas ficam no desenho). Motores também nos truss paralelos por baixo de uma viga. Eixos X/Y/Z ao mover a origem; o elemento vê-se enquanto se move. Favoritos divididos por tipo. Fixture copiado prende-se ao truss onde se cola. Painéis Uniview UR4.8 e Gloshine ZS 6.9 na biblioteca.",
- "notesEn": "Window selection picks fixtures in drag order (left to right, or the other way) and Distribute follows it. With ↑/↓ in the Fixture tool the fixtures on the other side of the truss are shown as a watermark. Stage PA beams at the centre of the 1st and 3rd bays, on top of the last tube. Convert to beam handles several selected drawings at once and upright arches (legs stay in the drawing). Hoists also on parallel trusses under a beam. X/Y/Z axes while moving the origin; the element shows while it moves. Favourites grouped by type. A copied fixture clamps to the truss where it is pasted. Uniview UR4.8 and Gloshine ZS 6.9 panels in the library.",
+ "version": "4.9.208",
+ "date": "2026-12-11",
+ "notes": "Corrigido o fecho da app ao criar fixtures (a barra das funções do canal). No assistente de fixtures o passo 2 tem o Tipo de aparelho (sugerido pelos canais), com aviso se tiver pan/tilt e for um aparelho fixo. Line arrays com o desenho 3D do fabricante: as caixas já não se sobrepõem, o frame aparece, e há frames reais da d&b (KSL, GSL, XSL, J, V, CCL) e o K3-BUMP. Arrays mistos de modelos compatíveis da mesma marca, só os que o manual permite (d&b KSL8/KSL12, XSL8/XSL12, J-SUB + J8/J12; L-Acoustics K1/K1-SB + K2 + Kara II), com o modelo por caixa nas Propriedades e aviso de ordem. Nas colunas, subs, painéis LED e estrados saem os campos de luz (pan, tilt, cor, abertura).",
+ "notesEn": "Fixed the app closing while building fixtures (the channel function bar). The fixture wizard step 2 now has the Fixture type (suggested from the channels), with a warning when it has pan/tilt but is a fixed type. Line arrays with the manufacturer's 3D drawing: boxes no longer overlap, the frame shows, with real d&b frames (KSL, GSL, XSL, J, V, CCL) and the K3-BUMP. Mixed arrays of compatible models of the same brand, only those the manual allows (d&b KSL8/KSL12, XSL8/XSL12, J-SUB + J8/J12; L-Acoustics K1/K1-SB + K2 + Kara II), with the model per box in Properties and an order warning. Speakers, subs, LED panels and decks no longer show the lighting fields (pan, tilt, colour, beam).",
  "downloads": {
   "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
   "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
  "packages": {
   "windows": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-   "sha256": "0021a94cae4563c41d34768f1a68a36e657030facefd4eb9e8f139bfec2c370d",
-   "size": 51975126,
-   "sig": "22041f0b2da360b7762821650fe4d0d56fca76ae783fc58c6ce520000e7208efa4f969293ebed2847254443fe7b7ccf52e096eaed2406266c12ebd7dbe59af00"
+   "sha256": "2ae67ed61dbe0aac4cae63458575863f82bcd43a07502c6e5c481e237ad679a0",
+   "size": 52018552,
+   "sig": "81e862bd10f354182c35399e56fa2d69fc2b962f3a0471977680283f60444f67a258d485f1b352ad62414d4a2c55f351edb7597b48b2967b49d0e1a0d3638e0d"
   },
   "mac": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-   "sha256": "037d22fbc01615070d886e19d34fcd125e281a7822e9e4482ec1c3f374b500bc",
-   "size": 98895526,
-   "sig": "9789461a9b8eeb8c3caa6382cdf6b6889830b53ff6216f5f3b9ad883ef9b846652fd3df7faaf78b40563ea7598a47f5b45a74e6edd5507b340ae4e78f6b3e908"
+   "sha256": "c41d342b5ff9e60f18ff8907198c421952c1d096206885b9c8c76c02ba9ada11",
+   "size": 98963928,
+   "sig": "730c0e3eea28573a233d7b3ab868a5ff61c68eab624f37812b804823ddcef11f498d77b10b1ac162cd6ce1b4fbe305ceb4ee31a1f6a1f5395aa39f37a15e1001"
   }
  }
 }
