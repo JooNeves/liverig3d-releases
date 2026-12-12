@@ -1,9 +1,9 @@
 {
  "format": "rigcalc-updates",
- "version": "4.9.208",
- "date": "2026-12-11",
- "notes": "Corrigido o fecho da app ao criar fixtures (a barra das funções do canal). No assistente de fixtures o passo 2 tem o Tipo de aparelho (sugerido pelos canais), com aviso se tiver pan/tilt e for um aparelho fixo. Line arrays com o desenho 3D do fabricante: as caixas já não se sobrepõem, o frame aparece, e há frames reais da d&b (KSL, GSL, XSL, J, V, CCL) e o K3-BUMP. Arrays mistos de modelos compatíveis da mesma marca, só os que o manual permite (d&b KSL8/KSL12, XSL8/XSL12, J-SUB + J8/J12; L-Acoustics K1/K1-SB + K2 + Kara II), com o modelo por caixa nas Propriedades e aviso de ordem. Nas colunas, subs, painéis LED e estrados saem os campos de luz (pan, tilt, cor, abertura).",
- "notesEn": "Fixed the app closing while building fixtures (the channel function bar). The fixture wizard step 2 now has the Fixture type (suggested from the channels), with a warning when it has pan/tilt but is a fixed type. Line arrays with the manufacturer's 3D drawing: boxes no longer overlap, the frame shows, with real d&b frames (KSL, GSL, XSL, J, V, CCL) and the K3-BUMP. Mixed arrays of compatible models of the same brand, only those the manual allows (d&b KSL8/KSL12, XSL8/XSL12, J-SUB + J8/J12; L-Acoustics K1/K1-SB + K2 + Kara II), with the model per box in Properties and an order warning. Speakers, subs, LED panels and decks no longer show the lighting fields (pan, tilt, colour, beam).",
+ "version": "4.9.210",
+ "date": "2026-12-12",
+ "notes": "Criar aparelhos: a pré-visualização mostra o corpo do aparelho em 3D com a luz do simulador (pan/tilt, cor, zoom, gobo, strobe); a janela cabe no ecrã e pode maximizar-se; strobe rápido; o strobe sem Hz e o zoom sem graus do manual são testados com valores de teste e avisados. Biblioteca: os projetores convencionais passam para o separador Fixtures; no Equipamento, \"Desenhos 3D dos fabricantes (importar .lrdraw)\" traz para este computador os desenhos 3D originais das caixas e frames feitos noutro computador.",
+ "notesEn": "Fixture creation: the preview shows the fixture body in 3D with the simulator light (pan/tilt, colour, zoom, gobo, strobe); the window fits the screen and can be maximised; fast strobe; strobe without Hz and zoom without degrees from the manual are tested with test values and flagged. Library: conventional projectors move to the Fixtures tab; under Equipment, \"Manufacturers' 3D drawings (import .lrdraw)\" brings the original 3D box and frame drawings made on another computer into this one.",
  "downloads": {
   "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
   "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
  "packages": {
   "windows": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-   "sha256": "2ae67ed61dbe0aac4cae63458575863f82bcd43a07502c6e5c481e237ad679a0",
-   "size": 52018552,
-   "sig": "81e862bd10f354182c35399e56fa2d69fc2b962f3a0471977680283f60444f67a258d485f1b352ad62414d4a2c55f351edb7597b48b2967b49d0e1a0d3638e0d"
+   "sha256": "d34929c4f56ccde972da93017df0d00263596e0097978465363962394d0e4d76",
+   "size": 52043801,
+   "sig": "67498568337d882446c1ffd48ad71ad2db086097191a00401abc789ef76e0ea3027ca60132d862178dc1cd597443dd1eac1187a399363f8140b67c3f23af8a0f"
   },
   "mac": {
    "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-   "sha256": "c41d342b5ff9e60f18ff8907198c421952c1d096206885b9c8c76c02ba9ada11",
-   "size": 98963928,
-   "sig": "730c0e3eea28573a233d7b3ab868a5ff61c68eab624f37812b804823ddcef11f498d77b10b1ac162cd6ce1b4fbe305ceb4ee31a1f6a1f5395aa39f37a15e1001"
+   "sha256": "3919453694428058922d8b96bd4a1ae57c722acf7fe68e6c18f54c051bbea1b6",
+   "size": 99029699,
+   "sig": "c9e119700e5d613a6375902732e0d139b2f3bf531018812f079195d9eee2cf2061a45161d051c5ad977cc3d50cae01bc26db2f4c1f909e266370bf0c6b35cc08"
   }
  }
 }
