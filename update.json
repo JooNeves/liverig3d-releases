@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.213",
+  "version": "4.9.214",
   "date": "2026-12-13",
-  "notes": "Ajuda ▸ Criar relatório para o suporte; com muitos aparelhos escolhidos vê-se a forma de cada um (sem a caixa que apanhava o tubo de baixo); layer bloqueado: a app diz porquê e desbloqueia; torre de andaime com Delete (pede confirmação) e Espelhar; Propriedades sem texto cortado; escrever nos layers centrado; painéis Gloshine com as medidas do fabricante.",
-  "notesEn": "Help ▸ Create a support report; many selected fixtures show their own shape; locked layer explains and unlocks; scaffold tower with Delete (asks first) and Mirror; Properties no longer cut off; layer name editing centred; Gloshine panels with maker dimensions.",
+  "notes": "Muito mais rápido com GDTF pesados (ex.: Martin Atomic 3000): os modelos 3D dos fabricantes ficam simplificados (até 3000 triângulos por peça, 5000 por aparelho). Liga o Sombreado para a placa gráfica desenhar.",
+  "notesEn": "Much faster with heavy GDTF files (e.g. Martin Atomic 3000): maker 3D models are simplified (up to 3000 triangles per part, 5000 per fixture). Turn Shaded on so the graphics card draws.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "3345edbe4e98ad0fe8fc7ba70357e23827d525c70de9535ccde0feb3e35c4cca",
-      "size": 52175235,
-      "sig": "50170bd1835ddedda5fe934432a98078ca485c86e5f19874fedd0585f231150e4fd82a4aafac5c4667538f16f8b0fb9764e481313052a1a196670e9a6f6f1a0f"
+      "sha256": "18975ea7a1544125a0b2eba4c0bda7842b844dd8d758c309453e02678257a374",
+      "size": 52183163,
+      "sig": "6c0881432b57efd84f740b652180ed25e9087d5f808b42c84dcd471a29eabd0eb5810ed99a47b43efdcc7cdb72dcad9350df752767abe470692e5ddaaf22140f"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "b00f77c230ac46aee6238ddc72f4f3a5c968029d0c2c815e1381b676e5e6164c",
-      "size": 99237319,
-      "sig": "83eca766d5dfb13d1625bb2f23cb77d2e56b20349c8f700ec7d5128fb16014bb94cb56a15e612cf83789c762ce346952f90f82b00375989920711393d23ef007"
+      "sha256": "db16aa738e53b99412d14b8d89c998cc1ff0f8ee6f6064511c25511a432fadbf",
+      "size": 99269014,
+      "sig": "8cff2a3e5b8f5f6d180ac702a1c777bd23a9992203673f7d027ecaa47ab313943756490211e65f0df1699e2f38015029676c148228aac4166aa259a4d99fb90d"
     }
   }
 }
