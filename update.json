@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.211",
+  "version": "4.9.212",
   "date": "2026-12-13",
-  "notes": "Desenhos 3D dos fabricantes: as caixas de som e os frames da d&b e da L-Acoustics passam a ter a cara original sem importar nada. A app vai buscar os ficheiros oficiais aos sites dos fabricantes quando há uma caixa destas no projeto (ou já todos em Biblioteca ▸ Equipamento ▸ \"Ir buscar os desenhos 3D aos sites dos fabricantes\"), converte-os e guarda-os neste computador; depois funcionam sem internet.",
-  "notesEn": "Manufacturers' 3D drawings: d&b and L-Acoustics loudspeakers and frames now get their original look without importing anything. The app fetches the official files from the manufacturers' websites when such a box is in the project (or all at once under Library ▸ Equipment ▸ \"Fetch the 3D drawings from the makers' websites\"), converts them and keeps them on this computer; they then work offline.",
+  "notes": "Colar aparelhos com a forma de cada um; parede de LED no tubo da frente, de trás ou ao centro; descida do steel flex corrigida; Ctrl+R com graus e rotação do grupo; estrados só com os campos que contam; Substituir o GDTF com a lista toda por marca (biblioteca e GDTF Share); voltar do editor ao assistente; barra ao distribuir.",
+  "notesEn": "Pasting fixtures shows each shape; LED wall on front, back or centre tube; steel flex drop fixed; Ctrl+R with degrees and group rotation; decks show only relevant fields; Replace GDTF lists everything by brand; back from the editor to the wizard; bar when distributing.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "3a5fd996e195604a2994f8224bab2dd1d83f5d998fddbd38bfeafc8f54313cc7",
-      "size": 52106365,
-      "sig": "942dab4ca816e873ac1816c0adb593e94c71861e2139353d3d89a2022ac1cc7cdf29e2ae05b9f5a0b5821f610a53287acd92aeedcba64d04c8fa457beb27b800"
+      "sha256": "3756f4c1de99e13b45939d8f7c83895b2dc1eefd00ca9e07d735b51b79d44a06",
+      "size": 52145136,
+      "sig": "55616fe7354ae45af42a09d3a173633f2b744eb6250ecce07a696f8e928573b6d804984f522b734b19f4795932abf414db5f99ae5281b00ecc8fd91b70980809"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "b4385a509c4235734bcebd48f7337d5ccacbeb794a4f9f12c5427bb0d7807d22",
-      "size": 99101902,
-      "sig": "95830fb8f3cc6a0f97ad323385ce5bd331056c67d4779cc0c9e5c909b60f1bdc89fcfeec44b3087b96a7c930d8e96c84452ceca8948bc6667ea7a0f81bd10c0f"
+      "sha256": "927515382995e3b6c4932fb23922b302986913710c1faa70274f1c8ed48a64d3",
+      "size": 99163091,
+      "sig": "012aa2cc79e86e6d4ac0d69e0f970036aaadefe7c800de70769a00aebb62e5848a2f09aeb2d6133e6341e16a5b950bd3683715e3846ecb457a866b92339b7402"
     }
   }
 }
