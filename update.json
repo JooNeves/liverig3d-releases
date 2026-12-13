@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.214",
+  "version": "4.9.215",
   "date": "2026-12-13",
-  "notes": "Muito mais rápido com GDTF pesados (ex.: Martin Atomic 3000): os modelos 3D dos fabricantes ficam simplificados (até 3000 triângulos por peça, 5000 por aparelho). Liga o Sombreado para a placa gráfica desenhar.",
-  "notesEn": "Much faster with heavy GDTF files (e.g. Martin Atomic 3000): maker 3D models are simplified (up to 3000 triangles per part, 5000 per fixture). Turn Shaded on so the graphics card draws.",
+  "notes": "Vista de frente: a mira técnica do ecrã fica por trás dos aparelhos, andaimes e truss que estão à frente. Os ecrãs novos ficam virados para a frente; botão 'Virar o ecrã' nas Propriedades da parede.",
+  "notesEn": "Front view: the LED test card stays behind fixtures, scaffolding and trusses in front of it. New LED walls face the front; 'Flip the screen' button in the wall properties.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "18975ea7a1544125a0b2eba4c0bda7842b844dd8d758c309453e02678257a374",
-      "size": 52183163,
-      "sig": "6c0881432b57efd84f740b652180ed25e9087d5f808b42c84dcd471a29eabd0eb5810ed99a47b43efdcc7cdb72dcad9350df752767abe470692e5ddaaf22140f"
+      "sha256": "869f96a5bd5f1f8bc14b0f4a78f2c9013c1147a0998b9ddd9683377ccad8a39c",
+      "size": 52185824,
+      "sig": "413636e20f1ce2270bf4611012e13e7324c0c28113b0ac02d3012ff5a63838027cd36b1f2516b33367229939e496f2a8e4a1e218f80060b01229eb1d3201f00e"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "db16aa738e53b99412d14b8d89c998cc1ff0f8ee6f6064511c25511a432fadbf",
-      "size": 99269014,
-      "sig": "8cff2a3e5b8f5f6d180ac702a1c777bd23a9992203673f7d027ecaa47ab313943756490211e65f0df1699e2f38015029676c148228aac4166aa259a4d99fb90d"
+      "sha256": "811d34bfdd27eb9acbc0fd094618a5744c0111baabe7f4113ea7ece6b4db4e5f",
+      "size": 99257667,
+      "sig": "eec7a77aea8833fb67041da5a45ee07a4f54a6a0aa9e4674b760550131086ffdddaa51e9a8b8066b38414ad59c1259ea03a9a11e78994ad945d4e34be073790a"
     }
   }
 }
