@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.216",
+  "version": "4.9.217",
   "date": "2026-12-13",
-  "notes": "Os aparelhos prendem-se aos tubos do andaime Layher/ADAPT (prumos, horizontais, diagonais e consolas), também na vista de frente. O painel aberto da beira tem uma pega larga na faixa laranja para alargar e estreitar.",
-  "notesEn": "Fixtures clamp onto Layher/ADAPT scaffold tubes (standards, ledgers, diagonals and brackets), also in the front view. The edge panel has a wide grip on the orange strip to widen and narrow it.",
+  "notes": "Texto da mira técnica dos ecrãs editável nas Propriedades da parede (título e texto por baixo). Aparelhos presos aos tubos do andaime; pega larga nos painéis da beira.",
+  "notesEn": "LED wall test card text editable in the wall properties (title and text below). Fixtures clamp onto scaffold tubes; wide grip on edge panels.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "8e16f94fc0ef63d8ebb0deda058116777c8454ae5f399b12f8d930e8a83c4a7e",
-      "size": 52197967,
-      "sig": "7639874f374fe5d2c1d6de51727c88382c2abf489bb7a65a0d2d9f595240f04b7b783755de21007dd48f34ad8f097a2b2023e4caa7c057e0ed3e341f5c531b01"
+      "sha256": "d7d17912250c863c9647eba7176bfa1dae3c0916bd984a8b60d49bd823ddd637",
+      "size": 52205474,
+      "sig": "d4b87cf60d7d37c65fefb3fb31b51986176aa16117b7ab3f53a7f7f2c040907927a2f46e9f9a2e2108c5ccf71adff68241b0f3086ecb697ce5808479938ced00"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "9d869fb633d6f63b134187404048fb6865ea8c6f8474d43ee57b96c5eba71625",
-      "size": 99288496,
-      "sig": "30d13d7310e11e21a6edfa8f08294a3ef4cd9429283340de717aae98ce51b680b1c311598bdd3621405e0355f42f6a6df7d10c407282f19a1fce6a363fe2f505"
+      "sha256": "a8d043caaa33b91fea68763fe8880dd7f0a3d1c147ce55a2741ee987a4dbf2e4",
+      "size": 99273865,
+      "sig": "a5c0e06261013015e69fa9a2cf133d7e068cee4b46302803ac4e6c1d174d98b3de4f90ff2390d8855da8764e2ea7c11550c45cea6cadb861c88d59df48b52304"
     }
   }
 }
