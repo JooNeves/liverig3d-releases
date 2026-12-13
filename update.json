@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.215",
+  "version": "4.9.216",
   "date": "2026-12-13",
-  "notes": "Vista de frente: a mira técnica do ecrã fica por trás dos aparelhos, andaimes e truss que estão à frente. Os ecrãs novos ficam virados para a frente; botão 'Virar o ecrã' nas Propriedades da parede.",
-  "notesEn": "Front view: the LED test card stays behind fixtures, scaffolding and trusses in front of it. New LED walls face the front; 'Flip the screen' button in the wall properties.",
+  "notes": "Os aparelhos prendem-se aos tubos do andaime Layher/ADAPT (prumos, horizontais, diagonais e consolas), também na vista de frente. O painel aberto da beira tem uma pega larga na faixa laranja para alargar e estreitar.",
+  "notesEn": "Fixtures clamp onto Layher/ADAPT scaffold tubes (standards, ledgers, diagonals and brackets), also in the front view. The edge panel has a wide grip on the orange strip to widen and narrow it.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "869f96a5bd5f1f8bc14b0f4a78f2c9013c1147a0998b9ddd9683377ccad8a39c",
-      "size": 52185824,
-      "sig": "413636e20f1ce2270bf4611012e13e7324c0c28113b0ac02d3012ff5a63838027cd36b1f2516b33367229939e496f2a8e4a1e218f80060b01229eb1d3201f00e"
+      "sha256": "8e16f94fc0ef63d8ebb0deda058116777c8454ae5f399b12f8d930e8a83c4a7e",
+      "size": 52197967,
+      "sig": "7639874f374fe5d2c1d6de51727c88382c2abf489bb7a65a0d2d9f595240f04b7b783755de21007dd48f34ad8f097a2b2023e4caa7c057e0ed3e341f5c531b01"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "811d34bfdd27eb9acbc0fd094618a5744c0111baabe7f4113ea7ece6b4db4e5f",
-      "size": 99257667,
-      "sig": "eec7a77aea8833fb67041da5a45ee07a4f54a6a0aa9e4674b760550131086ffdddaa51e9a8b8066b38414ad59c1259ea03a9a11e78994ad945d4e34be073790a"
+      "sha256": "9d869fb633d6f63b134187404048fb6865ea8c6f8474d43ee57b96c5eba71625",
+      "size": 99288496,
+      "sig": "30d13d7310e11e21a6edfa8f08294a3ef4cd9429283340de717aae98ce51b680b1c311598bdd3621405e0355f42f6a6df7d10c407282f19a1fce6a363fe2f505"
     }
   }
 }
