@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.217",
+  "version": "4.9.218",
   "date": "2026-12-13",
-  "notes": "Texto da mira técnica dos ecrãs editável nas Propriedades da parede (título e texto por baixo). Aparelhos presos aos tubos do andaime; pega larga nos painéis da beira.",
-  "notesEn": "LED wall test card text editable in the wall properties (title and text below). Fixtures clamp onto scaffold tubes; wide grip on edge panels.",
+  "notes": "Focar vários: escolhe os aparelhos, carrega em Focar e todos seguem o rato; o clique fixa (cabeças: pan e tilt; fixos: base e lira). As caixas de PA novas ficam viradas para a frente. Texto da mira editável; aparelhos no andaime.",
+  "notesEn": "Focus several: select the fixtures, press Focus and they all follow the mouse; a click sets them (moving heads: pan and tilt; fixed: base and yoke). New PA boxes face the front. Editable test card text; fixtures on scaffolding.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "d7d17912250c863c9647eba7176bfa1dae3c0916bd984a8b60d49bd823ddd637",
-      "size": 52205474,
-      "sig": "d4b87cf60d7d37c65fefb3fb31b51986176aa16117b7ab3f53a7f7f2c040907927a2f46e9f9a2e2108c5ccf71adff68241b0f3086ecb697ce5808479938ced00"
+      "sha256": "23300cc558eadf728eed5752347aa683e541c74c9bd6199c3a17f6812eb7d1e4",
+      "size": 52213727,
+      "sig": "2f3c5648a329315bd86aa6d7e5873e01157d6137fc43c27fe9863b9b8f95483bc2f67daf6e19748814d27f0f961744f1a064ee82ed099a943a3091e9c13c700c"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "a8d043caaa33b91fea68763fe8880dd7f0a3d1c147ce55a2741ee987a4dbf2e4",
-      "size": 99273865,
-      "sig": "a5c0e06261013015e69fa9a2cf133d7e068cee4b46302803ac4e6c1d174d98b3de4f90ff2390d8855da8764e2ea7c11550c45cea6cadb861c88d59df48b52304"
+      "sha256": "0ac885d813818563f0b433f50a76c7987e58e0f4581ef74bf42dd3e0751791ad",
+      "size": 99282668,
+      "sig": "033bfee5a5f19d451bb98b9d30c65c86645b101f9b857c7c9890bfcc43077d70ad5a94e59f823640ba4a004d623d79f09f7569fb4e6b4fd0811fbed27e030f02"
     }
   }
 }
