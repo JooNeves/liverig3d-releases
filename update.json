@@ -1,25 +1,25 @@
 {
- "format": "rigcalc-updates",
- "version": "4.9.210",
- "date": "2026-12-12",
- "notes": "Criar aparelhos: a pré-visualização mostra o corpo do aparelho em 3D com a luz do simulador (pan/tilt, cor, zoom, gobo, strobe); a janela cabe no ecrã e pode maximizar-se; strobe rápido; o strobe sem Hz e o zoom sem graus do manual são testados com valores de teste e avisados. Biblioteca: os projetores convencionais passam para o separador Fixtures; no Equipamento, \"Desenhos 3D dos fabricantes (importar .lrdraw)\" traz para este computador os desenhos 3D originais das caixas e frames feitos noutro computador.",
- "notesEn": "Fixture creation: the preview shows the fixture body in 3D with the simulator light (pan/tilt, colour, zoom, gobo, strobe); the window fits the screen and can be maximised; fast strobe; strobe without Hz and zoom without degrees from the manual are tested with test values and flagged. Library: conventional projectors move to the Fixtures tab; under Equipment, \"Manufacturers' 3D drawings (import .lrdraw)\" brings the original 3D box and frame drawings made on another computer into this one.",
- "downloads": {
-  "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-  "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
- },
- "packages": {
-  "windows": {
-   "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-   "sha256": "d34929c4f56ccde972da93017df0d00263596e0097978465363962394d0e4d76",
-   "size": 52043801,
-   "sig": "67498568337d882446c1ffd48ad71ad2db086097191a00401abc789ef76e0ea3027ca60132d862178dc1cd597443dd1eac1187a399363f8140b67c3f23af8a0f"
+  "format": "rigcalc-updates",
+  "version": "4.9.211",
+  "date": "2026-12-13",
+  "notes": "Desenhos 3D dos fabricantes: as caixas de som e os frames da d&b e da L-Acoustics passam a ter a cara original sem importar nada. A app vai buscar os ficheiros oficiais aos sites dos fabricantes quando há uma caixa destas no projeto (ou já todos em Biblioteca ▸ Equipamento ▸ \"Ir buscar os desenhos 3D aos sites dos fabricantes\"), converte-os e guarda-os neste computador; depois funcionam sem internet.",
+  "notesEn": "Manufacturers' 3D drawings: d&b and L-Acoustics loudspeakers and frames now get their original look without importing anything. The app fetches the official files from the manufacturers' websites when such a box is in the project (or all at once under Library ▸ Equipment ▸ \"Fetch the 3D drawings from the makers' websites\"), converts them and keeps them on this computer; they then work offline.",
+  "downloads": {
+    "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
+    "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
   },
-  "mac": {
-   "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-   "sha256": "3919453694428058922d8b96bd4a1ae57c722acf7fe68e6c18f54c051bbea1b6",
-   "size": 99029699,
-   "sig": "c9e119700e5d613a6375902732e0d139b2f3bf531018812f079195d9eee2cf2061a45161d051c5ad977cc3d50cae01bc26db2f4c1f909e266370bf0c6b35cc08"
+  "packages": {
+    "windows": {
+      "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
+      "sha256": "3a5fd996e195604a2994f8224bab2dd1d83f5d998fddbd38bfeafc8f54313cc7",
+      "size": 52106365,
+      "sig": "942dab4ca816e873ac1816c0adb593e94c71861e2139353d3d89a2022ac1cc7cdf29e2ae05b9f5a0b5821f610a53287acd92aeedcba64d04c8fa457beb27b800"
+    },
+    "mac": {
+      "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
+      "sha256": "b4385a509c4235734bcebd48f7337d5ccacbeb794a4f9f12c5427bb0d7807d22",
+      "size": 99101902,
+      "sig": "95830fb8f3cc6a0f97ad323385ce5bd331056c67d4779cc0c9e5c909b60f1bdc89fcfeec44b3087b96a7c930d8e96c84452ceca8948bc6667ea7a0f81bd10c0f"
+    }
   }
- }
 }
