@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.219",
-  "date": "2026-12-13",
-  "notes": "Escolher com o rato: ganha o objeto que está à frente (aparelho, truss, motor, andaime, sólido ou desenho). PA: o motor já vem no frame e com 2 motores ficam os dois dentro do frame. Folhas: andaimes com a cor do layer e a mira dos ecrãs, como no CAD.",
-  "notesEn": "Mouse picking: the front-most object wins (fixture, truss, hoist, scaffold, solid or drawing). PA: the hoist comes on the frame, and with 2 hoists both stay inside the frame. Sheets: scaffolding in the layer colour and the LED test card, as in CAD.",
+  "version": "4.9.220",
+  "date": "2026-12-14",
+  "notes": "O PA com o desenho do fabricante passa a ficar a laranja quando é escolhido com o rato.",
+  "notesEn": "A PA with the maker's drawing now turns orange when picked with the mouse.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "e4fd18d635a91a102889ab592eabcc96c6f6e0cc8b623c6c3195539714f28a9d",
-      "size": 52218249,
-      "sig": "8dec5894bdbdb56fd4a7c223a1f55fd0e86f140fe9759fe6b91a7bf734712e95084758727c85f7f18c7aa44d0be6cd5cd4f16fddfa50625d2a6a5c3a4edd8f07"
+      "sha256": "0392358aae698aab051ef2d4148f171aa103988470a55c40e78d3ef44010023c",
+      "size": 52220898,
+      "sig": "45ab28841fb93e44a44e2ca1ecc90a6dbde3247e94df9a359250c946c3956fa1c253009ac75d7d369d49dca704a7e5036fbc011f6ec137167608559f04daaf02"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "859f25a604b72262b12f2410ffb5bc9e89f2ecdddc450e9730b2e8582abb1fab",
-      "size": 99291175,
-      "sig": "7779108c6e891f9c9d3557a93b98e062129d2ac60ef018b18c9e7e8582ddd6fbf3b3a3af5346cd76db38c6542d181a494f6e1a48f6abccb0c8956a46eaab8800"
+      "sha256": "ae5060a4dfc09e325d8ce4ce3d96da9abd2393e14b020596feff63a2c4ece24a",
+      "size": 99292006,
+      "sig": "0b1d266ce76150e2d99cf70a923ab49ff960517b652edacff77ac32ec44fb04c88ef3d59a48fb257a28edab74575dcb1bfc1bf07a2340ca617d67aaa7553a80b"
     }
   }
 }
