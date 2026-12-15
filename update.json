@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.223",
+  "version": "4.9.224",
   "date": "2026-12-15",
-  "notes": "Rigging: etiquetas completas em cada motor, steel flex e ponto do PA (modelo, carga, pior caso, WLL e %), também afastado e nas folhas dos Layouts com a vista de Rigging. Escolha Simples/Completas na barra do Rigging.",
-  "notesEn": "Rigging: full labels on every hoist, steel flex and PA point (model, load, worst case, WLL and %), also zoomed out and on Layout sheets with the Rigging view. Simple/Full choice on the Rigging bar.",
+  "notes": "Tamanho da letra: em Opções ▸ Aspeto a letra da app e a das etiquetas do desenho (CAD, Rigging, Layouts); nas Propriedades de cada objeto o tamanho da sua etiqueta.",
+  "notesEn": "Text size: Options ▸ Appearance sets the app text size and the drawing label size (CAD, Rigging, Layouts); each object's Properties set its own label size.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "a284086f0bfa6b46584a85fff477cafc48a1699b5c2b795c696fe7aea59761dd",
-      "size": 52231791,
-      "sig": "b8068139a099433f986c00be9d4dee7f8cde78abb38d4f785a21a17b21a8db51e8f6c6b0206fafbaca5c91b905f200b8dadc90a358ac3733786d33b38c949105"
+      "sha256": "3809c3b93aeea4221be002746e434faa8ce0e61ee2933302d4ec7f0a4d0de63f",
+      "size": 52239346,
+      "sig": "71b7f07105b23a0b63eb226de19e91f0780945ec002d58c568092a4acc32e885a30087fb2df7536adbd97e3d800f17de938bb82fcf8d4818b9c245ff7c798400"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "fd959e219d53896b1fcae3afb3788a20512bee827bb434b809cb27a398e23deb",
-      "size": 99312289,
-      "sig": "e0156d4b5d46cdb714ba38094ddc7ed3b70ab59801ae770e0556d1bd17514854d4393bc3809974ec4dd794dd7817901438c67c183f119fee25c59f8b65a89e0b"
+      "sha256": "de14752d13e7033e28ea3796de65a393a5080222ad0ad0abb350945cf7489b52",
+      "size": 99326288,
+      "sig": "ca5f52a90a8d0b9ef0fa8e05cfac0f198c2f6731f3cfb99ac4c217356fd10f1f7c517809b804d89be8cd0c09be4c0a7b2c6950b4a870a89c4a03461714ae340a"
     }
   }
 }
