@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.227",
+  "version": "4.9.228",
   "date": "2026-12-15",
-  "notes": "Criar aparelho: sai a opção do manual em PDF (usa Com IA); os .xmlp da grandMA2 já abrem com os canais todos (CMY, roda de animação, velocidades).",
-  "notesEn": "Create fixture: the PDF manual option is gone (use With AI); grandMA2 .xmlp files now open with all channels (CMY, animation wheel, speeds).",
+  "notes": "Carimbo com campos à escolha (esconder, acrescentar, em branco); legenda de rigging com todos os símbolos; peso dos cabos e da corrente nos motores; a lista de motores muda o motor e a WLL; o Nº motor é o nome.",
+  "notesEn": "Title block with chosen fields (hide, add, blank); rigging legend with every symbol; cable and chain weight on hoists; the hoist list changes the hoist and WLL; the hoist number is the name.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "aa6a31b5f21f0396c3486ef9e5cd34deead277affe55a4219a7ed9619a0e6ca1",
-      "size": 52285794,
-      "sig": "bb6b1b11b36c917fc0f8d1c9f103962effba7388f7bba40c192f3f626cec050e6265f003132f0aa6f2fe2b2121caa0f26324d07de7997b12c61d97a66e6b7c0b"
+      "sha256": "710720484f80fa6b1ad40869dfcef673f9852eeda3434e64888f0b83deee7426",
+      "size": 52328343,
+      "sig": "185ca461ee3723921497082bfc2f1026533f20b84c7eb99de91dc91182a4674aa0ed298e59b4efc800fbc365361ae94b148ad0079b40055b92b6c0bad19c1806"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "30d6d131c479daebfae47461cd2544e325f231e5e0b96f7ca01d5fb2dc89d0bb",
-      "size": 99390294,
-      "sig": "4064f212f00ba7060b787840acfbd265f8fa3d84722049239ba4ab56fb73e40677b187e0a831fb71efcc4fd555c6de6cacbe46e282e3b96aeb7f5090300d4b02"
+      "sha256": "aa1ddb82905cd09a8bf541a2d6bb71cacc52c318114ddc6baeb3086dbfcebe32",
+      "size": 99445594,
+      "sig": "3334feb62341e191b5f76c79eb407d48a5b466f1437cd73486d829b68f019135094eaa147f325b05830b2a4b3675d6b4f0f7ec5c697f5549e211fe675d82bf0a"
     }
   }
 }
