@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.225",
+  "version": "4.9.226",
   "date": "2026-12-15",
-  "notes": "Criar aparelhos a partir da grandMA2/grandMA3: o XML sem canais (falta o ChannelType) já não dá erro — a app pergunta o tipo de aparelho (spot, wash, beam, PAR LED…). Lê também os .xmlp/.pxml da MA quando não vêm cifrados.",
-  "notesEn": "Create fixtures from grandMA2/grandMA3: an XML without channels (missing ChannelType) no longer fails — the app asks for the fixture type (spot, wash, beam, LED PAR…). Also reads MA .xmlp/.pxml files when they are not encrypted.",
+  "notes": "Legenda de rigging nos Layouts; legendas na horizontal; números das folhas acompanham a ordem; importar a informação da produção de outro projeto; motor do PA no frame (ou em cima) e a descer com ele; agarras só nos aparelhos que as usam; a roda só muda um campo depois de o escolher.",
+  "notesEn": "Rigging legend in Layouts; horizontal legends; sheet numbers follow the order; import production info from another project; PA hoist on the frame (or at the top) and moving with it; clamps only on fixtures that use them; the wheel only changes a field after selecting it.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "2ea69c3cf6dcb41414b0c874f9efee6f62eed28856e8b0925c375dddac3a4aa4",
-      "size": 52243240,
-      "sig": "bb1b14edfd6ebfc4521989e61ef80b0a82d86452a2f6c97e673b497e91ca0d16b49db10eb126757ca6cefe896ab1b9742a1d952f5682f21306196675d5a7cb02"
+      "sha256": "d289759b81f466c352282c07f49c62ee8006c0a9ced72c9e7ea4e21e8b6e17bf",
+      "size": 52281142,
+      "sig": "1bac0fe4c4e724da7f9607d2ba172c44bad358df42a065fe6ca6dca89b9f40e080713804bd53a1db89fdb608e99c2bd22bb49f29efd4a37795bec8e684fe3002"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "95ea9097b3f321e6fc9492ea1797605f9211dc0216324f156671a28eb3a16e45",
-      "size": 99324927,
-      "sig": "58222e78d20d8176287d4af0cac6ec85aec3fad27707c45fe76b9574b5a6e24e0c3a04eb1f423a0b8c85f5414d85c50f3565cf394a07a20a75804bf5a43bbd05"
+      "sha256": "734181a41b0e8493812eca25f16b368bd15d0bc4a1f29d084c29b85a610c4810",
+      "size": 99367840,
+      "sig": "b3423909a9cb578852e345459b63d024c61d7368a85ab5f66cedfa5bfce81d52e2d61eace35882c3f945153b9953c268e1965b7876eb52bd7ff54e2ef2483a0d"
     }
   }
 }
