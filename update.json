@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.222",
+  "version": "4.9.223",
   "date": "2026-12-15",
-  "notes": "Parede de LED roda toda à volta do centro; PA a 0° virado para a frente; espelhar cria parede nova e só as cópias ficam escolhidas; aparelhos soltos no chão a 0 m ou no topo do palco/estrado; cores dos layers certas nos layouts; desenho importado sem o grupo do desenho do fabricante; strobes pelas imagens do ecrã; o frame do PA acompanha a viga; altura do frame ao chão; colar com eixos presos.",
-  "notesEn": "LED wall rotates as a whole; PA at 0° faces the front; mirror makes a new wall and selects only the copies; loose fixtures sit at 0 m or on stage/deck tops; exact layer colours on layouts; imported drawing no longer shows the maker-drawing group; strobes counted by screen frames; PA frame follows the beam; frame height above floor; paste keeps locked axes.",
+  "notes": "Rigging: etiquetas completas em cada motor, steel flex e ponto do PA (modelo, carga, pior caso, WLL e %), também afastado e nas folhas dos Layouts com a vista de Rigging. Escolha Simples/Completas na barra do Rigging.",
+  "notesEn": "Rigging: full labels on every hoist, steel flex and PA point (model, load, worst case, WLL and %), also zoomed out and on Layout sheets with the Rigging view. Simple/Full choice on the Rigging bar.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "91114b69f51be1b77f4320a8fdcb92a03518a79f5b42c1be130b34f86c566fd6",
-      "size": 52226611,
-      "sig": "4f854e40dd3c84105de73804421cb87881b463069be94b091243119fba0ceb51131ae04ed8d433bdd4ad3475bcd5165eeec23baf9927785d224b356e33dcc20b"
+      "sha256": "a284086f0bfa6b46584a85fff477cafc48a1699b5c2b795c696fe7aea59761dd",
+      "size": 52231791,
+      "sig": "b8068139a099433f986c00be9d4dee7f8cde78abb38d4f785a21a17b21a8db51e8f6c6b0206fafbaca5c91b905f200b8dadc90a358ac3733786d33b38c949105"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "0f5939a581744b6c6f4e9cfea2c571a6d0df0c22c352f1ad0f2deb6adee3a0dc",
-      "size": 99307635,
-      "sig": "6688691c95e1f955075d4bd72196f63d7cd272d72b01411612a0587a180bcedae7c24c2066c4ae5d3575a4a25638cfc81951ef353caf677f78c528fade396e02"
+      "sha256": "fd959e219d53896b1fcae3afb3788a20512bee827bb434b809cb27a398e23deb",
+      "size": 99312289,
+      "sig": "e0156d4b5d46cdb714ba38094ddc7ed3b70ab59801ae770e0556d1bd17514854d4393bc3809974ec4dd794dd7817901438c67c183f119fee25c59f8b65a89e0b"
     }
   }
 }
