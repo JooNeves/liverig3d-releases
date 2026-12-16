@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.229",
-  "date": "2026-12-15",
-  "notes": "Legenda: duplicar uma linha da mesma máquina com outro nome e quantidade; tabela de patch: o modo DMX escolhe-se da lista do GDTF.",
-  "notesEn": "Legend: duplicate a row of the same fixture with another name and quantity; patch table: the DMX mode is chosen from the GDTF list.",
+  "version": "4.9.230",
+  "date": "2026-12-16",
+  "notes": "Patch: grelha de 64 universos por cima dos canais; arrastar um universo para outro passa tudo para lá (se o outro tiver fixtures, trocam). Na grelha dos canais, vários escolhidos andam juntos.",
+  "notesEn": "Patch: a grid of 64 universes above the channels; drag a universe onto another to move everything there (if the other has fixtures, they swap). In the channel grid, several selected fixtures move together.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "cd27f037457197f5c1c7e1cd373870677238ea1181dc32297ab1b123194e7176",
-      "size": 52328503,
-      "sig": "617edfa6f087ea037edc2530499884971fe7bb9c3debec774b39d3fa2e462a34b76f89e142af50e67783a380149099247c60d5de52e28581dbb35bc929d39d03"
+      "sha256": "4ce5a938fc0b11c81fb2fd3d687d9ddf4649cd672022db09ba628b19e1ed9f7d",
+      "size": 52349974,
+      "sig": "9effb7bf00e7a8af485a74386b3b6c39f079453b65c528852ec9e67a77f0b3afe01454fcb2f5293c8f6644df51beb548e2039a33d2348d8f4abb99d4d70b430c"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "66d70a5c18017be879aced01d46ba3d4ac5a0a71f840e071a76f2ac49ee2e4a3",
-      "size": 99446628,
-      "sig": "ecfe7d430a8c3a16879d713f2d8abfa5c553512678cc5d6325f0054c4fe35363637d6da31f5d973bd920e06413912b3453b7a5eafcb367b6d206c29037794e0c"
+      "sha256": "291b59af53941fb21b3445e118c12233fc96ddac54fc2067329786ddde36a3bf",
+      "size": 99507234,
+      "sig": "8e600c659a61cfb9cd8a221e31e7cf39d6acce5f747325222e23f613b1e55d6702fc7d8bce6da18343dda5e305972094ce015fe8fb8920ce270f4fb06529be00"
     }
   }
 }
