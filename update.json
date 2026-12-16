@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.235",
+  "version": "4.9.237",
   "date": "2026-12-16",
-  "notes": "Folha de medidas mais larga: a tabela passa para colunas lado a lado. Etiquetas dos aparelhos na folha à escolha (ID, patch, modelo, modo, canais, marca, layer, cor…).",
-  "notesEn": "Wider measurement sheet: the table now runs in side-by-side columns. Fixture labels on the sheet are selectable (ID, patch, model, mode, channels, maker, layer, colour…).",
+  "notes": "Corrente de 24 m por omissão nos motores (0 nas Predefinições tira). O peso dos cabos escrito na Lista de motores soma na carga.",
+  "notesEn": "Hoists now count 24 m of chain by default (0 in Defaults turns it off). Cable weight typed in the hoist list now adds to the load.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "45cbd681a26a472dcc7b9cbfec4c257e87f2d1c6d33dc61278f100e51e990c71",
-      "size": 52405909,
-      "sig": "816a3be487cc9d02c9bce804ce7177c9e3a8c1f3037c9a42948639bd86dece50d8996f818df2787eff5770b7b403d37bc769ea9bd2e067e8cf6a0df4ae62860c"
+      "sha256": "f7d3422574040b3db9b998bf53fcaaddaf5cfd2e896a05766dca4574102748f7",
+      "size": 52415394,
+      "sig": "d22e68aaed86ccaea58a60ec822b5912d3c3267a6e4d19b8e9e1165e2e63e10f8083f259b04ec3ab35f8a27fc2c8473f7d02db8ad102207b0cccc5e84ce15e02"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "c2f5cee86a432273198f96c56615e4527857f3a3a9c5369b54359e623e58cc23",
-      "size": 99600698,
-      "sig": "2a03dde6cd8f1340bbff2de0f91a30a27e00227bffa73b0c3fc2e7e5444a53fd929821851f3ba84245b813e6e2b0c2c09a53094c5c66ae8ef53d9471c02c7805"
+      "sha256": "a4b96803681709b81a9ee29a282d2aaf88aaea08849d8a6a6a5c4dff2fd5ef08",
+      "size": 99611553,
+      "sig": "675a2fbc9d4703e3f07f63772f13544c8498988c9d9f04422ca10db0fe8ebfc92694402f7af96b258cb3f62873641a6857ef67a15a77ca8fa74d317f92dbe505"
     }
   }
 }
