@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.234",
+  "version": "4.9.235",
   "date": "2026-12-16",
-  "notes": "Efeitos: Sparkular Cyclone II, Creeper AQ PLUS, ECO2JET e acessórios com os canais DMX dos fabricantes. Folha de medidas com as duas vistas, do centro, truss do CAD, sem sobreposição. Legenda com uma linha por ecrã e a mesa de iluminação. Vigas nas folhas do Rigging à escolha.",
-  "notesEn": "Effects: Sparkular Cyclone II, Creeper AQ PLUS, ECO2JET and accessories with the makers' DMX channels. Measurement sheet with both views, from the centre, CAD truss, no overlap. Legend with one line per screen and the lighting console. Beam info on Rigging sheets optional.",
+  "notes": "Folha de medidas mais larga: a tabela passa para colunas lado a lado. Etiquetas dos aparelhos na folha à escolha (ID, patch, modelo, modo, canais, marca, layer, cor…).",
+  "notesEn": "Wider measurement sheet: the table now runs in side-by-side columns. Fixture labels on the sheet are selectable (ID, patch, model, mode, channels, maker, layer, colour…).",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "d2f4bb0aaf179d16f21555db38da677bd0ee282ca9dd6997f76bba8ee9c61639",
-      "size": 52396752,
-      "sig": "a33fca5c6c2c5bc3749146f2c82c3e66bbe3a440f3bf380b9aa09dbd0fc1eb4d22353c7651d65d8ab8fe1819930d968a3e72d101d43a118ce13719e12630a304"
+      "sha256": "45cbd681a26a472dcc7b9cbfec4c257e87f2d1c6d33dc61278f100e51e990c71",
+      "size": 52405909,
+      "sig": "816a3be487cc9d02c9bce804ce7177c9e3a8c1f3037c9a42948639bd86dece50d8996f818df2787eff5770b7b403d37bc769ea9bd2e067e8cf6a0df4ae62860c"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "836a047fd5b3375eb83510f04da1f6bfe6fea2366494469db5d323003128609a",
-      "size": 99578739,
-      "sig": "f177b12d09014c656212bbac1edf4ac3fa322569a95b0e3402bc5aa70cef15d14686300b12d39a7b1bc6673b18a7c3db6ff3e8c6b601da5183258b4b3b7b1f03"
+      "sha256": "c2f5cee86a432273198f96c56615e4527857f3a3a9c5369b54359e623e58cc23",
+      "size": 99600698,
+      "sig": "2a03dde6cd8f1340bbff2de0f91a30a27e00227bffa73b0c3fc2e7e5444a53fd929821851f3ba84245b813e6e2b0c2c09a53094c5c66ae8ef53d9471c02c7805"
     }
   }
 }
