@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.231",
+  "version": "4.9.234",
   "date": "2026-12-16",
-  "notes": "Etiquetas dos aparelhos por tipo de máquina: arrastar no desenho da janela, guardar e usar noutro tipo; na vista de cima, em linha (tubos de baixo por cima do truss, tubos de cima por baixo). Folha de medidas do truss com as cores do CAD e as medidas dos tubos de baixo e de cima separadas.",
-  "notesEn": "Fixture labels by fixture type: drag in the window's drawing, save and reuse on another type; top view in-line option (bottom chords above the truss, top chords below). Truss measurement sheet with CAD colours and separate bottom/top chord measurements.",
+  "notes": "Efeitos: Sparkular Cyclone II, Creeper AQ PLUS, ECO2JET e acessórios com os canais DMX dos fabricantes. Folha de medidas com as duas vistas, do centro, truss do CAD, sem sobreposição. Legenda com uma linha por ecrã e a mesa de iluminação. Vigas nas folhas do Rigging à escolha.",
+  "notesEn": "Effects: Sparkular Cyclone II, Creeper AQ PLUS, ECO2JET and accessories with the makers' DMX channels. Measurement sheet with both views, from the centre, CAD truss, no overlap. Legend with one line per screen and the lighting console. Beam info on Rigging sheets optional.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "326cbf62dab91936915bdcb52d4c050b1b5c5a14cc597e6b5e0b911fed73890f",
-      "size": 52360596,
-      "sig": "6f5f92ade3126ad3c94fd791fe48ed06f112bc93998eaa38b13fe4e5b794d490d97a351cbe50ffe28d631c0c4a94d26dd5aa8cda1286ab719e4a883cb7b9910a"
+      "sha256": "d2f4bb0aaf179d16f21555db38da677bd0ee282ca9dd6997f76bba8ee9c61639",
+      "size": 52396752,
+      "sig": "a33fca5c6c2c5bc3749146f2c82c3e66bbe3a440f3bf380b9aa09dbd0fc1eb4d22353c7651d65d8ab8fe1819930d968a3e72d101d43a118ce13719e12630a304"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "1eea494b0a928444867b7802d5bca915ebb0ca182ef435a1b8b8d470f98a5f51",
-      "size": 99521372,
-      "sig": "f7d98c068c5de36bde0f3a2f043b6d9456e58fd7ff338667e5815d662693252b61ba39f7ac26c143c60df33d8f63e55461d19d5a7299891e78fdf8476dfa6a00"
+      "sha256": "836a047fd5b3375eb83510f04da1f6bfe6fea2366494469db5d323003128609a",
+      "size": 99578739,
+      "sig": "f177b12d09014c656212bbac1edf4ac3fa322569a95b0e3402bc5aa70cef15d14686300b12d39a7b1bc6673b18a7c3db6ff3e8c6b601da5183258b4b3b7b1f03"
     }
   }
 }
