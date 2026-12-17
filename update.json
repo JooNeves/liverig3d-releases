@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.239",
+  "version": "4.9.240",
   "date": "2026-12-17",
-  "notes": "Folha de medidas: no PDF o truss e os aparelhos ficam à escala, como no ecrã.",
-  "notesEn": "Measurement sheet: in the PDF the truss and fixtures are now to scale, as on screen.",
+  "notes": "Folha de medidas: os aparelhos mostram os mesmos campos que as etiquetas (ID, patch, …).",
+  "notesEn": "Measurement sheet: fixtures show the same fields as their labels (ID, patch, …).",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "a654add72d401b0f69167cbfcb934b570d2ec596da1da28c2577bf5355d9ed2b",
-      "size": 52424417,
-      "sig": "4738478070b1ff247e701b62b1d4802179387291e8b919fcf9c318ec625c4027fcd71121358511d4282e3e118586df286803b490801863dc3c5927b6efd95201"
+      "sha256": "ceec9ceee1b680a24976425368be5977d8ff2dafd48dacd2f65a864a33f01221",
+      "size": 52425788,
+      "sig": "4d065b35b906ea8070363f42f4338c486651aae9f9b48b79b95796aad54b7263fbda84a33b8388d0f691d0c831a6b83edd01e1cff4906b45ecec75b0b75acb09"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "ca147f8563284b71095461cfceca37e27485f7af0880c20f50cd3f9b7d908832",
-      "size": 99638140,
-      "sig": "49d11e84e39d08f21236e1659ae78ad67629935ee3dc265ad2a4c6d468b87fba2cfc952587fbd3ecd88c11cd82d7dd970b522dce1b9f80260c9765501e54950c"
+      "sha256": "f772f27187586ec241e46a81f0483d8c9259f094ef7bf59454c6d02b0bcbd0ce",
+      "size": 99638848,
+      "sig": "5b0af4dedda3113a59f47a70e563a00d1dac5fedb4c4b2378c15e61fcbc0967e9bd895e9bff77776144d93882cc483f45ef70defe2016763c122b91e3acd2305"
     }
   }
 }
