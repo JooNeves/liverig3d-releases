@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.238",
+  "version": "4.9.239",
   "date": "2026-12-17",
-  "notes": "Folha de medidas: truss e símbolos à escala certa. Sparkular Cyclone II e ECO2JET com forma própria. Efeitos com modo de canais (Propriedades, Patch, legenda). A legenda usa o mesmo símbolo da vista de cima do CAD. Corrente de 24 m por omissão.",
-  "notesEn": "Measurement sheet: truss and symbols at the right scale. Sparkular Cyclone II and ECO2JET have their own shape. Effects have a channel mode (Properties, Patch, legend). The legend uses the same symbol as the CAD top view. 24 m of chain by default.",
+  "notes": "Folha de medidas: no PDF o truss e os aparelhos ficam à escala, como no ecrã.",
+  "notesEn": "Measurement sheet: in the PDF the truss and fixtures are now to scale, as on screen.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "57b66f6b7d4885e8d2542fc062aae9c55f8d379601a68eb9b0c7f5df2312da76",
-      "size": 52424284,
-      "sig": "f3df7435ad29dfae8a2b99a408e804c41e8395ff81f1093d7ee26b398d600fd30aa9d467a301fb9ffbf9309a5fb22d86ba0b8ff599e8488f98352f5788008609"
+      "sha256": "a654add72d401b0f69167cbfcb934b570d2ec596da1da28c2577bf5355d9ed2b",
+      "size": 52424417,
+      "sig": "4738478070b1ff247e701b62b1d4802179387291e8b919fcf9c318ec625c4027fcd71121358511d4282e3e118586df286803b490801863dc3c5927b6efd95201"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "0124ad8245d8454615f1fe57340979509d7d8b20fff25517408da0bd56feb1eb",
-      "size": 99638132,
-      "sig": "e6fa3f0d288761e5f5768c75de13b2b0745c8c203916c4f9412fb612d60d5f790477ffebd2ba369f55151e617089186f01b959346131b9dac85ded9f9da32a0d"
+      "sha256": "ca147f8563284b71095461cfceca37e27485f7af0880c20f50cd3f9b7d908832",
+      "size": 99638140,
+      "sig": "49d11e84e39d08f21236e1659ae78ad67629935ee3dc265ad2a4c6d468b87fba2cfc952587fbd3ecd88c11cd82d7dd970b522dce1b9f80260c9765501e54950c"
     }
   }
 }
