@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.241",
-  "date": "2026-12-17",
-  "notes": "As folhas exportadas em PDF ou impressas já não mostram motores fora da vista (por cima da legenda). A legenda dos aparelhos fica com os nomes certos.",
-  "notesEn": "Sheets exported to PDF or printed no longer show hoists outside the view (over the legend). The fixture legend keeps the right names.",
+  "version": "4.9.246",
+  "date": "2026-12-19",
+  "notes": "Materiais: grelha com famílias, cubo das faces, balde e arrastar para a face. Duplicar layer (fica nas mesmas scenes). Fixture ID dos novos segue o último do mesmo tipo; sem 'Numerar todos'. Patch: planta do CAD com ID e universo/endereço; tabela tipo Excel (patch seguido, modo, ID, universo, DMX). Tabelas: mudar em todas as linhas escolhidas. Layouts: copiar peças para outras folhas. Enchimento 2D (cor, linhas, quadrícula, pontos, setas…).",
+  "notesEn": "Materials: grid with families, face cube, bucket and drag onto faces. Duplicate layer (kept in the same scenes). New Fixture IDs follow the last of the same type; 'Number all' removed. Patch: CAD plan with ID and universe/address; Excel-like table (sequential patch, mode, ID, universe, DMX). Tables: change all selected rows. Layouts: copy items to other sheets. 2D fills (colour, lines, grid, dots, arrows…).",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "19b4f2aa8e0b04b03f1eb955dae3f32fe91ce4b16fa8b8d98262248c51754186",
-      "size": 52424047,
-      "sig": "b810aa333e6c57cae0972304154eaabdb8eed104d62b0645e8313d01c84ef1dd67a14f11c56d2c9bf4965bf1cd3563557587807605f88ecbf8097f8039e03005"
+      "sha256": "25c3baec7319e0915b80ccd4a15a8a86e587d927408726124e7352775f1192c1",
+      "size": 52668395,
+      "sig": "a3852141f5e6c3ed0bc956fd2be017995e8167195843f7b9335a7e68a0626cc260887b040f538ef12005f19e6db86fd37bc695733e7437ccaad6c6cd59307406"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "fff76a90557e6fb33ae1d490fcc6ffebf84bdef33621301569ad598ad57ee6b1",
-      "size": 99635868,
-      "sig": "588926d385380ff34f9f93c385934b1d26526072f3cb5386c6edc2950b72330b97781ce7e30426406d5fa50c1e8554f4eb37a1d65fa017d74c2ada5050718e01"
+      "sha256": "5823bbd0ee6160e4c2e9f4af1b7e9fb5d977db0c066cbc4da53f622572490c2f",
+      "size": 100030888,
+      "sig": "0ebdfbcd232886d02e02e31487f9ca3ee0c1cdf2140aab91ee421996b232bc091c40c0284a8b29ff5c1b20d251f812fef9bfd22189b5e4478558e2e301942f0a"
     }
   }
 }
