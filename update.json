@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.247",
-  "date": "2026-12-20",
-  "notes": "Truss com a geometria do fabricante (folding e vertical com travessas). Box truss: esquinas e cubos por marca. Truss curvo peça a peça com o tamanho de peça do manual, peças viradas para fazer S; círculos uns sobre os outros com + para motor/steel flex/bridle; curvo só como truss ou pre-rig. Importar da grandMA2: atributos de todos os tipos (velocidades, rotação de pan/tilt, HSB, tint, shaper, roda de cores, efeitos, clips, LED de cor) e canais pela ordem do endereço. Editor de aparelhos: corpo de outro aparelho da biblioteca.",
-  "notesEn": "Trusses with the maker's geometry (folding and vertical with rungs). Box truss: corners and cubes by brand. Curved truss piece by piece with the manual's piece size, flipped pieces for S shapes; rings on top of rings with + for hoist/steel flex/bridle; curved only as truss or pre-rig. grandMA2 import: attributes of all types (speeds, pan/tilt rotation, HSB, tint, shaper, colour wheel, effects, clips, coloured LEDs) and channels in address order. Fixture editor: body from another library fixture.",
+  "version": "4.9.249",
+  "date": "2026-12-21",
+  "notes": "Cabeças móveis novas com o corpo 3D do aparelho de referência: spot = Robe MMX Spot, beam = Clay Paky Sharpy, wash = Robe Robin 600 LEDWash (da biblioteca GDTF ou descarregado da GDTF Share).",
+  "notesEn": "New moving heads use the reference fixture's 3D body: spot = Robe MMX Spot, beam = Clay Paky Sharpy, wash = Robe Robin 600 LEDWash (from the GDTF library or downloaded from GDTF Share).",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "974043022a9778f6634eec53a8193054ba69d4b21c5b5db77ef4bd1a12ab7107",
-      "size": 52718422,
-      "sig": "cedbe83665487fec3326942984968394644945924fafb76726cd565a346fda373ed85ea4aad59df8c8c3e588483a618d2334d1ef475bb0bda91570cbab45c100"
+      "sha256": "3a41419e2a52110f796e30873c587b83ad8e7c35520ddde06c4bdc1368c5a915",
+      "size": 52730217,
+      "sig": "41edd47508406f02cc763912c2d0c109b990d7e08f72847d592c22795350d1657a4303ea92736b68227b2532daa3476c716b89f9bace3809d943dba5546b780e"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "8bfadd3862769c6e48f6288cee2c424b07e213f0e012491ab91eaa9edceec056",
-      "size": 100086750,
-      "sig": "6a824bad296b6eb67e04534f3b288a9446f13cbd4191b4de17c4c4e2cd4dd6bbbda5763bfeabf11644c737943c92185df9cb246b09292e0d768177c54f5b3103"
+      "sha256": "73495a667ae37bfff66159ad018ba214fcc9cb7175cbb99ad8cade8acb6d0899",
+      "size": 100135961,
+      "sig": "f9652e258068bca736ee46c683f4ce248e89e640988a35d8fc529e9c813cda1aad7a5b33833b135f9f1b7c172cfac3ffde7ef32c51e00db2d316bdb7eeaaa20a"
     }
   }
 }
