@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.249",
+  "version": "4.9.250",
   "date": "2026-12-21",
-  "notes": "Cabeças móveis novas com o corpo 3D do aparelho de referência: spot = Robe MMX Spot, beam = Clay Paky Sharpy, wash = Robe Robin 600 LEDWash (da biblioteca GDTF ou descarregado da GDTF Share).",
-  "notesEn": "New moving heads use the reference fixture's 3D body: spot = Robe MMX Spot, beam = Clay Paky Sharpy, wash = Robe Robin 600 LEDWash (from the GDTF library or downloaded from GDTF Share).",
+  "notes": "Corpo de desenho das cabeças móveis novas refeito: base de cantos redondos, lira larga com tampas dos motores, cabeça torneada com aro da lente (linha moderna).",
+  "notesEn": "Drawn body of new moving heads redone: rounded base, wide yoke with motor caps, turned head with lens bezel (modern look).",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "3a41419e2a52110f796e30873c587b83ad8e7c35520ddde06c4bdc1368c5a915",
-      "size": 52730217,
-      "sig": "41edd47508406f02cc763912c2d0c109b990d7e08f72847d592c22795350d1657a4303ea92736b68227b2532daa3476c716b89f9bace3809d943dba5546b780e"
+      "sha256": "e01787e87a9492ca9d9690bb18703cd3f06ca37332fad35bf13fbdb3d58dda82",
+      "size": 52738775,
+      "sig": "863fb64c0fb0e987ab94604c7c708913c8b57df8339b89422d175de2753c4a7b4dfff67ebce5afe4afd968e3e3d2c976f419cbccd827490a9e89ad994b955001"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "73495a667ae37bfff66159ad018ba214fcc9cb7175cbb99ad8cade8acb6d0899",
-      "size": 100135961,
-      "sig": "f9652e258068bca736ee46c683f4ce248e89e640988a35d8fc529e9c813cda1aad7a5b33833b135f9f1b7c172cfac3ffde7ef32c51e00db2d316bdb7eeaaa20a"
+      "sha256": "ab9c44952452588fd4c5cb528d1251a91168d9090591ad1245fa40c634fd626a",
+      "size": 100147737,
+      "sig": "c1948d39992d2c50d27933a573b556e1ecb4ceafe6c05df3d4d9205b8818c8626b1666690b8cd07230b29fc7ff9f680416c801e9ff2fbf1f3073acce4c4d6b04"
     }
   }
 }
