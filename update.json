@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.254",
+  "version": "4.9.255",
   "date": "2026-12-24",
-  "notes": "Encaixe (snap) ao desenhar uma Surface: pontas, meios, centros, interseções e o ponto mais próximo de uma aresta. Botão Surface na barra Desenho. Converter linha em tubo (com agarras ou solto). Menu Ferramentas: Partir, Converter, Dividir, Extrudir, Extrudir objetos, Concordância, Alinhar, Matriz, Distribuir fixtures, Distribuir objetos, Operações booleanas e Juntar malha.",
-  "notesEn": "Snapping while drawing a Surface: ends, midpoints, centres, intersections and nearest point on an edge. Surface button in the Draw bar. Convert a line to a tube (with clamps or loose). Tools menu: Break, Convert, Divide, Extrude, Extrude objects, Fillet, Align, Array, Distribute fixtures, Distribute objects, Boolean operations and Consolidate mesh.",
+  "notes": "Converter linhas em tubo: cada linha passa a ser um tubo e a app pergunta o diâmetro (ou o tubo da biblioteca). Ferramentas ▸ Distribuir e alinhar abre a janela Distribuir de sempre; sem fixtures alinha ou espaça os objetos. O menu Ferramentas liga ao Rodar, Espelhar, Explodir e Agrupar que já existiam.",
+  "notesEn": "Convert lines to pipe: each line becomes its own pipe and the app asks for the diameter (or a library pipe). Tools ▸ Distribute and align opens the existing Distribute window; with no fixtures it aligns or spaces objects. The Tools menu links to the existing Rotate, Mirror, Explode and Group.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "94a3515653bedaefc4a68d22176b26fefbb7d808396a9114c2783bf12eba01d6",
-      "size": 52924143,
-      "sig": "71558a9da26cdc0a678b0d9005db745089c0c04ef5903c2efd64eee537eed1ef8985c4302da76bded1fca31905d6ac7788b00da34a091d45c5ec7607da4f8306"
+      "sha256": "6c877326f62870d74946ae037a3fdb818e99d2b1d13db7c0d31bde5abb788546",
+      "size": 52931603,
+      "sig": "8d8a4f5db7cc32ea0fe9f85b58525e0cf1fe80a8828712776c524b07bdfd108ad98799f5395019751ad0d638c61d76c13dc72e15c3fc7551f32b28825024e602"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "8619036c6291cd6ea8e2a328d9d1e9ab59f023d2b8c5a273426b7c53a4be5f78",
-      "size": 100471924,
-      "sig": "1b3fb365cac85d8e982b12190fa0fffe3116d9902b371ff849fcfbb3238d50bb7f975d5da377c405789a5d35a578e21902e8e1b4e1c14a939b959ad53279d30d"
+      "sha256": "649e3de12cbfb25aac6a19d7870de83ec442d54bd8cff60a57fddaba75f52572",
+      "size": 100488835,
+      "sig": "36c6d970f99be98c33df0bf3196332f9d710e10e4222a4021944cf686e8a9fac815ecbf208a43fa856012cef6115a861ac13c9e0fe61201a3562f0a343c7ce0e"
     }
   }
 }
