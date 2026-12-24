@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.250",
-  "date": "2026-12-21",
-  "notes": "Corpo de desenho das cabeças móveis novas refeito: base de cantos redondos, lira larga com tampas dos motores, cabeça torneada com aro da lente (linha moderna).",
-  "notesEn": "Drawn body of new moving heads redone: rounded base, wide yoke with motor caps, turned head with lens bezel (modern look).",
+  "version": "4.9.252",
+  "date": "2026-12-24",
+  "notes": "A luz sai da lente ou da face de LEDs toda (janela Ver ▸ Saída da luz dos aparelhos). Truss folding como os dos fabricantes (Prolyte, Global Truss, Milos, James Thomas em A; Litec MyT dobra na largura). Peças de box truss em cada marca da aba Truss, esquinas com a forma de cada código.",
+  "notesEn": "Light leaves the whole lens or LED face (View ▸ Light output of fixtures). Folding truss shaped like the makers' (Prolyte, Global Truss, Milos, James Thomas as A-frames; Litec MyT folds across its width). Box truss pieces under each brand in the Truss tab, corners shaped by their code.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "e01787e87a9492ca9d9690bb18703cd3f06ca37332fad35bf13fbdb3d58dda82",
-      "size": 52738775,
-      "sig": "863fb64c0fb0e987ab94604c7c708913c8b57df8339b89422d175de2753c4a7b4dfff67ebce5afe4afd968e3e3d2c976f419cbccd827490a9e89ad994b955001"
+      "sha256": "f61011d93bc2dde0c63992276f48c7af3ec5922b3bc517f2ca3eb0f98399c0f0",
+      "size": 52796500,
+      "sig": "012e97a5cbdd1d4fa2b3096c85567887611cfe2122ed2fb43d6392dece9315641fec4b100c95d4253cdbbd3e01ee9f0571b6fdc5d89e85fb5035b95069062c02"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "ab9c44952452588fd4c5cb528d1251a91168d9090591ad1245fa40c634fd626a",
-      "size": 100147737,
-      "sig": "c1948d39992d2c50d27933a573b556e1ecb4ceafe6c05df3d4d9205b8818c8626b1666690b8cd07230b29fc7ff9f680416c801e9ff2fbf1f3073acce4c4d6b04"
+      "sha256": "00a3ac60d31c767ac60d3ff52cf854724a8d0c4657f962acf23ab3deafe44c93",
+      "size": 100259629,
+      "sig": "a44f27b28453fb01f44c7be4d95944fd3a4df69111f5ed7333ce30fca3dd5b87b4f3d3c7ff57d01140e612f970936e764bcd0017a183bf0e82843c68765e670d"
     }
   }
 }
