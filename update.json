@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.257",
+  "version": "4.9.258",
   "date": "2026-12-25",
-  "notes": "Converter em tubo ou em viga já não muda a forma: cada peça do bloco fica no sítio onde está (deitada, inclinada ou de pé); num desenho em linhas 3D as diagonais e os dois banzos passam a vigas.",
-  "notesEn": "Converting to a tube or a beam no longer changes the shape: every piece of the block stays where it is (lying, sloped or upright); in a 3D line drawing the diagonals and both chords become beams.",
+  "notes": "A Surface agarra os pontos à altura do encaixe (ponta de um tubo, canto de um sólido): pontos a alturas diferentes dão uma surface inclinada ou de pé. Os tubos soltos encaixam nas pontas e no meio do eixo e têm as pontas redondas, por isso as dobras entre tubos ficam ligadas.",
+  "notesEn": "Surface points snap at the height of the snapped point (tube end, solid corner): points at different heights give a sloped or upright surface. Loose tubes snap at their axis ends and middle and have rounded ends, so bends between tubes are closed.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "49518a2889f78e99ee1bc13fae2f8db1c3d442ac14ca434a4a223257f5cbf3b3",
-      "size": 52934287,
-      "sig": "14968a2eb07c57427a8b0be2dcfb3b833fa9d2e28cf3389b74cad143f70300a13dfb6df66ecf65188501a3f8180c094771e358815e1cd727c9ea2d23f46df705"
+      "sha256": "7d17043235c68abb17d290caa603f13d58bcb1b7eac527b21b2903eb73bf23cd",
+      "size": 52941631,
+      "sig": "95ffad579f5c07c5802b41a4360c42180eee63aeea6ee9360f20d13ed6290d9578ea6bc4d65183a70367f4ae6bde3bb4bcfa3f3de89f0181fc842c22a9d7680b"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "088db9b1995441a4d2628ca569a329c89d5ac514bcbbce03a14be6da96974d99",
-      "size": 100477017,
-      "sig": "af1dc9683d20c47411a18479929ce4a5f32e1d8f2cd91620bc2027fed5dcb1902d3e01e96d18888d389b11e13f172f16abeff8911db39c03c7d670bb8ebaea00"
+      "sha256": "ceab3cafe89359116281f6209b90ffd41c742dc3c9f21abf79823ddf8ff47750",
+      "size": 100503397,
+      "sig": "4d779f0727b5f58c2b377653785f2119b7fc4a8f347536e1d5ffff5bbed6b0ddbde6a051132528cd19e9fb78b026d4fcbfe27b38a0c8b18ebf066d724236c00b"
     }
   }
 }
