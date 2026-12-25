@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.256",
-  "date": "2026-12-24",
-  "notes": "Tubos convertidos ficam exatamente nas linhas (prumos e diagonais incluídos). Menus sem opções repetidas: o mesmo nome e o mesmo ícone em todo o lado. Ecrãs LED: imagem só à frente, ligações atrás, painel com a profundidade certa.",
-  "notesEn": "Converted tubes stay exactly on the lines (uprights and diagonals included). Menus without repeated options: same name and icon everywhere. LED screens: image on the front only, connectors at the back, correct panel depth.",
+  "version": "4.9.257",
+  "date": "2026-12-25",
+  "notes": "Converter em tubo ou em viga já não muda a forma: cada peça do bloco fica no sítio onde está (deitada, inclinada ou de pé); num desenho em linhas 3D as diagonais e os dois banzos passam a vigas.",
+  "notesEn": "Converting to a tube or a beam no longer changes the shape: every piece of the block stays where it is (lying, sloped or upright); in a 3D line drawing the diagonals and both chords become beams.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "cde36ced6cb9cfcea97cbcfef9bbdafe18cecbc63ed88c5c0cc43ba2b0da8fcc",
-      "size": 52933006,
-      "sig": "0cb3ed6232e9a1109edca142752bea12c4adc099655d443c4292f69e778e92c0e2313b07f9acba1e3617c39d948ee403f8d6b3f65032f1e386dbfad860ff8106"
+      "sha256": "49518a2889f78e99ee1bc13fae2f8db1c3d442ac14ca434a4a223257f5cbf3b3",
+      "size": 52934287,
+      "sig": "14968a2eb07c57427a8b0be2dcfb3b833fa9d2e28cf3389b74cad143f70300a13dfb6df66ecf65188501a3f8180c094771e358815e1cd727c9ea2d23f46df705"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "2a8b290b664af6137328367a8f3d45db1f65106ae14e8daa5320ad04ada22afa",
-      "size": 100483914,
-      "sig": "8e4a35aea9500e01becf06b517728567d491236447e96772484664307ab97965397cb35ce07fa0aad935ad6328d533626e06fc50d2469dab146ef23e3ad56805"
+      "sha256": "088db9b1995441a4d2628ca569a329c89d5ac514bcbbce03a14be6da96974d99",
+      "size": 100477017,
+      "sig": "af1dc9683d20c47411a18479929ce4a5f32e1d8f2cd91620bc2027fed5dcb1902d3e01e96d18888d389b11e13f172f16abeff8911db39c03c7d670bb8ebaea00"
     }
   }
 }
