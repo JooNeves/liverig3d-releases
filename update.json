@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.259",
-  "date": "2026-12-26",
-  "notes": "Com a Surface (e as outras ferramentas que pedem pontos) já se pode rodar a vista a meio do desenho: o cubo de orientação e Alt + arrastar rodam, Ctrl + arrastar move, sem pôr pontos a mais.",
-  "notesEn": "While drawing a Surface (and the other point tools) the view can now be rotated: the view cube and Alt + drag orbit, Ctrl + drag pans, without adding extra points.",
+  "version": "4.9.261",
+  "date": "2026-12-28",
+  "notes": "Surface fechada em forma côncava (arco) enche só por dentro. Tubo solto convertido em viga do teto, com o diâmetro do tubo.",
+  "notesEn": "Closed concave surfaces (arches) now fill only inside. Loose tubes can be converted into ceiling beams, keeping the tube diameter.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "b434eb1158e7892df2ec363142210722863e07426b2e064b639281de9af15f7f",
-      "size": 52944031,
-      "sig": "fa77c43535c5517e489ea0d954b0cebcb05e914ccbedaec75e9d22f55b35fee534b6bfa4ad2014cae618df0ec045e58759206a55e55d67daf972540a162cd706"
+      "sha256": "d5dafb1e2f299dad99b7426d2e23b1243561cf60bfe2c6afe48417ae78266edf",
+      "size": 52951980,
+      "sig": "4003aa82ce9bc621ad851924b94e5bb7adf143c4934a1ad4dc0bac167c8c307ff24582be35002e958ba6d8ae863893ef4e2b9af50699a8b316178aeee8648c0b"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "0d5c1f2a6c849fffb525cd46373316307558a420981c033433482158a6439fed",
-      "size": 100504049,
-      "sig": "fa49ab4b87178366635f2fed3bd404279831d883631db914b98530c689df7fef7959f6c879a75dec97d7dc01d2a419836e77d51a0271d5562f619e6e100b7a00"
+      "sha256": "d0c145f1f4004387c00939b11a432dab4b360b3fc13a53a4d9ff3562d7268b6e",
+      "size": 100509356,
+      "sig": "0f371783a1101815a7c46d95a20518a633ece008a02940af610ef720cf5bd42855ae4b1b1aa502202eb2a24bdecc25a83f8c40f7f30ae2d83ce60dd0a5173e05"
     }
   }
 }
