@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.262",
+  "version": "4.9.263",
   "date": "2026-12-28",
-  "notes": "Vigas feitas de um tubo ou de um desenho ficam iguais à peça no CAD, sem o tracejado de suspensão para cima (continua no Rigging e no cálculo).",
-  "notesEn": "Beams made from a tube or drawing look like the original piece in CAD, without the dashed suspension line (still shown in Rigging and used in the calculation).",
+  "notes": "O comprimento do truss muda a partir do centro (motores das pontas ficam nas pontas, painéis ao centro ficam ao centro). Arrastar um aparelho para outro truss encaixa como um aparelho novo, com marca de água.",
+  "notesEn": "Truss length now changes from the centre (end hoists stay at the ends, centred panels stay centred). Dragging a fixture onto another truss snaps like a new fixture, with a watermark.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "a1ea33611176b4413d17d10d1e36e7a5d51691445612fd94864440470838466c",
-      "size": 52951895,
-      "sig": "7d7b0f3ad25ea5602e6b221e5c5189a7d686f51494ca4ebd6ef3ab8e0c1ff77bb8965a50d56caa16dcf28f62e7f393e5d051218f083926c36fa92897641bb704"
+      "sha256": "cb4ab91b079814942356af1994554066e0e1f891151efa30bcf46fe80f3ea9d9",
+      "size": 52954501,
+      "sig": "a0b5998212a1a6e82769a1d6ab8d7ac1bad91504a33c36e56b53073fea4519b11618d64f30c706b221a01fc0f93b3bcd081b2ea499e983fb32c36427fb440d0e"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "0f0df8b5d4cf4aecb9870edb3368e2737b5c092938413107f17ab5008a51ea5d",
-      "size": 100510927,
-      "sig": "fd93c210d313495c6c87462db18c11847afdc9f7785d7a6ea3abd54333cb7aab5844de559f2a1af904b1fcce72ff2bf7c8f1114abebf6fa6811ac1355855070e"
+      "sha256": "ee33d07dce10c326b920c84be2ff7a10279114fca331d19cb8f1211322ad3dbc",
+      "size": 100518870,
+      "sig": "780a9e48a4232f0fd6c63deefd784e3e2e193e78df153020bbb5fbaa11829e27198c072fd0410e20484ae7e404f0057885e25a7ccdc732636c0b2bc919402206"
     }
   }
 }
