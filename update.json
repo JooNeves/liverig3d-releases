@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.261",
+  "version": "4.9.262",
   "date": "2026-12-28",
-  "notes": "Surface fechada em forma côncava (arco) enche só por dentro. Tubo solto convertido em viga do teto, com o diâmetro do tubo.",
-  "notesEn": "Closed concave surfaces (arches) now fill only inside. Loose tubes can be converted into ceiling beams, keeping the tube diameter.",
+  "notes": "Vigas feitas de um tubo ou de um desenho ficam iguais à peça no CAD, sem o tracejado de suspensão para cima (continua no Rigging e no cálculo).",
+  "notesEn": "Beams made from a tube or drawing look like the original piece in CAD, without the dashed suspension line (still shown in Rigging and used in the calculation).",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "d5dafb1e2f299dad99b7426d2e23b1243561cf60bfe2c6afe48417ae78266edf",
-      "size": 52951980,
-      "sig": "4003aa82ce9bc621ad851924b94e5bb7adf143c4934a1ad4dc0bac167c8c307ff24582be35002e958ba6d8ae863893ef4e2b9af50699a8b316178aeee8648c0b"
+      "sha256": "a1ea33611176b4413d17d10d1e36e7a5d51691445612fd94864440470838466c",
+      "size": 52951895,
+      "sig": "7d7b0f3ad25ea5602e6b221e5c5189a7d686f51494ca4ebd6ef3ab8e0c1ff77bb8965a50d56caa16dcf28f62e7f393e5d051218f083926c36fa92897641bb704"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "d0c145f1f4004387c00939b11a432dab4b360b3fc13a53a4d9ff3562d7268b6e",
-      "size": 100509356,
-      "sig": "0f371783a1101815a7c46d95a20518a633ece008a02940af610ef720cf5bd42855ae4b1b1aa502202eb2a24bdecc25a83f8c40f7f30ae2d83ce60dd0a5173e05"
+      "sha256": "0f0df8b5d4cf4aecb9870edb3368e2737b5c092938413107f17ab5008a51ea5d",
+      "size": 100510927,
+      "sig": "fd93c210d313495c6c87462db18c11847afdc9f7785d7a6ea3abd54333cb7aab5844de559f2a1af904b1fcce72ff2bf7c8f1114abebf6fa6811ac1355855070e"
     }
   }
 }
