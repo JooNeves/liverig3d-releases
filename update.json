@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.265",
+  "version": "4.9.266",
   "date": "2026-12-29",
-  "notes": "Rigging: as etiquetas dos motores ficam todas com o mesmo alinhamento (à direita do símbolo, sem o tapar). Legenda dos aparelhos com o mesmo desenho e tamanho da planta da folha. Peso por posição com tudo: cargas, truss, motores, corrente e cabos.",
-  "notesEn": "Rigging: hoist labels share one alignment (right of the symbol, never covering it). Fixture legend uses the same drawing and size as the sheet plan. Position weight now includes everything: loads, truss, hoists, chain and cables.",
+  "notes": "PDF e impressão das folhas: os aparelhos desenham-se pela ordem certa (o ecrã e a cobertura já não os tapam). O ecrã LED da frente tapa a mira do ecrã de trás.",
+  "notesEn": "Sheet PDF and print: fixtures are drawn in the right depth order (screens and roofs no longer cover them). A nearer LED screen now covers the test card of the one behind it.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "2bdd7d44d14bd6af77710c29a9983efe00f822cafeb26ece1d4a256a405b586d",
-      "size": 52963726,
-      "sig": "24eb63b503fc4e43e1f2a7ed1c18d85d8b1f33e3129d4af6e08ef3ed7ff473db2649586381d0eff491655fa69732ba7b029dc39908130fb6dff4c1fa74555604"
+      "sha256": "95afbd45e3626b9f1be38d9d2001939f2068942b4039056727b521132bf2e7bc",
+      "size": 52973607,
+      "sig": "b47257bd50cfeedbea0727f526e2feb10a0a4bcecefe5c23e087798d2a13ccea368314da196647704f5f1c5899003b8be3dc978679701e07006d0e8daccf7c09"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "27d38e9cc4eb08fc8abe62afd052dc738017c22053fc5192181803000339ad0f",
-      "size": 100547679,
-      "sig": "e9db3d26119b9203d160a7e268e7b54b36e4871d22ba6bb383c896e8ea04e075c56b9d9f1994bc7456bc0d80d059c1774f1097c308b67dc136299faeef35b608"
+      "sha256": "bed7795f60289c7e37b716046838632c31eda2811a4ef3df62df3f7eeb9eb7fc",
+      "size": 100556191,
+      "sig": "14ede144a74d6034ed9732c0aaaa236314a25c9e5e1b7f0c60f5015905a5354872d1dee6bae1a55edc5e74a4e1eea5e4b3dfe959a01df5da355550c3c523ae04"
     }
   }
 }
