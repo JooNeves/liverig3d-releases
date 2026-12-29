@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.266",
+  "version": "4.9.267",
   "date": "2026-12-29",
-  "notes": "PDF e impressão das folhas: os aparelhos desenham-se pela ordem certa (o ecrã e a cobertura já não os tapam). O ecrã LED da frente tapa a mira do ecrã de trás.",
-  "notesEn": "Sheet PDF and print: fixtures are drawn in the right depth order (screens and roofs no longer cover them). A nearer LED screen now covers the test card of the one behind it.",
+  "notes": "Vista de frente: as etiquetas dos motores uns atrás dos outros ficam numa coluna arrumada, pela ordem do número, sem se taparem.",
+  "notesEn": "Front view: labels of hoists behind one another now stack in a tidy column, in number order, without overlapping.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "95afbd45e3626b9f1be38d9d2001939f2068942b4039056727b521132bf2e7bc",
-      "size": 52973607,
-      "sig": "b47257bd50cfeedbea0727f526e2feb10a0a4bcecefe5c23e087798d2a13ccea368314da196647704f5f1c5899003b8be3dc978679701e07006d0e8daccf7c09"
+      "sha256": "08eac603160c81f214e1749b1548fdb2d6676bf6e67db8d279e47af29e260cd0",
+      "size": 52982573,
+      "sig": "964f6a686756c4dac84b747e2cb69d3f4493fded25fdb018b996ee524d22a93d5501f62475a64e5bcf612e4c5b4874a30973a4471690c9caabdc8a5e45532a01"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "bed7795f60289c7e37b716046838632c31eda2811a4ef3df62df3f7eeb9eb7fc",
-      "size": 100556191,
-      "sig": "14ede144a74d6034ed9732c0aaaa236314a25c9e5e1b7f0c60f5015905a5354872d1dee6bae1a55edc5e74a4e1eea5e4b3dfe959a01df5da355550c3c523ae04"
+      "sha256": "f286e41082813269ec5e2d318f137d2e9b27bb70fa4a682ad9d1f88f0df0496f",
+      "size": 100568288,
+      "sig": "cecb1cacf2248f0275e08fbd9b79f6342506327ac21c19dccc5261c4f483693417beccd4ccec7a3a3f3aa728702173295b9814fba17f8a28ae72c984efd5af0e"
     }
   }
 }
