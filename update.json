@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.274",
+  "version": "4.9.275",
   "date": "2026-12-30",
-  "notes": "Editor de aparelhos mais leve (o corpo 3D já não se redesenha sempre); Live mais leve e mostra as imagens por segundo.",
-  "notesEn": "Lighter fixture editor (the 3D body no longer redraws all the time); lighter Live view that shows frames per second.",
+  "notes": "Quando uma atualização não fica instalada a app avisa e diz porquê; o relatório para o suporte leva o registo da atualização e onde vai o tempo de cada imagem.",
+  "notesEn": "When an update does not install the app now says so and why; the support report includes the update log and where each frame's time goes.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "1a5b85fcaa388b85e0f631a56a36d39a61ec8d67ccf8077aa77d4a97143b67fd",
-      "size": 53059467,
-      "sig": "8884ffe33d8e843d8eebab7085aa909f5c8b41a73094a3440e5d4cce0fcc170e0a79eeb8ac2cf13a2c7b088fb9bba0db84f845dbb4983d727a659b7af77b9402"
+      "sha256": "fb31e62a7a6659cb6819bb5322d0e4944e4743b121dc58a192596f7e15a5f3eb",
+      "size": 53069943,
+      "sig": "a7bed1d16b9731aa22eaf30a6132e11fe8c94e8e2efa95bfcacf0d93f13a8dfea8afead13ca26ba2a5f74da0a82b14190b34396806566216751c5c27ff8ac404"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "f231df0227a96f31f11b400d738b035ac5b770a3a14812662d8f0583c77b98e9",
-      "size": 100669765,
-      "sig": "ac438cbf57618f386d90b2ac18340996f0aff23b61c67b29ac6e6feae2fee2759f31d7d0851835696dca18270991f6edb81d647f0adc3008ad94f7e1381c890a"
+      "sha256": "a95f07b83ee2ad7b6798104110d87192758e8e862d64a0ee978a23d74f0d52c1",
+      "size": 100672553,
+      "sig": "71e1e2e155ebd2cfd11d8ed748df71cd10a586d93b8a46e9bed443970f333f6d9f065c7c7bc6bf56b7f54d1dd4aba5a80c5002389a9708dccb1609ff0bdeed04"
     }
   }
 }
