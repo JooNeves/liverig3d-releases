@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.273",
+  "version": "4.9.274",
   "date": "2026-12-30",
-  "notes": "Opções ▸ Projeto: grupos, layers e scenes de outro projeto. Fixtures nos tubos de baixo de origem (↑ de cima), também ao colar, distribuir e na janela de seleção. Rodar na vista de frente/lado à volta do eixo da vista. Mover vários fixtures no chão juntos. Selecionar fixtures lembra os tipos fechados. Painéis da beira só abrem em cima do separador.",
-  "notesEn": "Options ▸ Project: layer groups, layers and scenes from another project. Fixtures grab the bottom chords by default (↑ top), also when pasting, distributing and window-selecting. Rotate in front/side view about the view axis. Several floor fixtures move together. Select fixtures remembers collapsed types. Edge panels open only on the tab.",
+  "notes": "Editor de aparelhos mais leve (o corpo 3D já não se redesenha sempre); Live mais leve e mostra as imagens por segundo.",
+  "notesEn": "Lighter fixture editor (the 3D body no longer redraws all the time); lighter Live view that shows frames per second.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "62dd2cdcf512c143376f46e6cf71c5657c18cec714d7a78934dd6f6625842ca4",
-      "size": 53059718,
-      "sig": "355debe31d366f3f8a90a79c4adfdf49c4d5d794c0b2c11432b986670c070131c74fc1d365b7f761c35a0fa3ff6cf7009663a66c47e49a25f565d9974bc0680b"
+      "sha256": "1a5b85fcaa388b85e0f631a56a36d39a61ec8d67ccf8077aa77d4a97143b67fd",
+      "size": 53059467,
+      "sig": "8884ffe33d8e843d8eebab7085aa909f5c8b41a73094a3440e5d4cce0fcc170e0a79eeb8ac2cf13a2c7b088fb9bba0db84f845dbb4983d727a659b7af77b9402"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "5f3a7426be1753914af21e1af928596c46aa21b882569284df7367b9e113c9b2",
-      "size": 100669526,
-      "sig": "3c8d3e515e49204eaf2f8877b4ca46554e0b2a5ac9b8cf87e6e46feb76b9c08995c7814c61c7560f7b70ebf9be772f5c3e4ea183999629809f3b382743035406"
+      "sha256": "f231df0227a96f31f11b400d738b035ac5b770a3a14812662d8f0583c77b98e9",
+      "size": 100669765,
+      "sig": "ac438cbf57618f386d90b2ac18340996f0aff23b61c67b29ac6e6feae2fee2759f31d7d0851835696dca18270991f6edb81d647f0adc3008ad94f7e1381c890a"
     }
   }
 }
