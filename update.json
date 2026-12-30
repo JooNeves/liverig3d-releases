@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.271",
+  "version": "4.9.272",
   "date": "2026-12-30",
-  "notes": "Peças das torres: carros (sleeve blocks), dobradiças, estabilizadores e suportes do motor das marcas da biblioteca, com o peso do fabricante quando publicado. Inclui as versões 4.9.268 a 4.9.270 (versões numeradas arrumadas, juntas cónicas, topos e bases de torre).",
-  "notesEn": "Tower parts: sleeve blocks, hinges, outriggers and hoist brackets for the library brands, with makers' weights where published. Includes 4.9.268 to 4.9.270 (numbered versions tidied, conical joints, tower tops and bases).",
+  "notes": "Botão «Símbolos +» (barra Ferramentas e menu Ver) para mostrar ou esconder os + de motor, steel flex e bridle.",
+  "notesEn": "«+ symbols» button (Tools bar and View menu) to show or hide the hoist, steel flex and bridle + markers.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "bfaf38a9a90c2fb08a00a4ec787ca1280a07794ad2e6bdbc93a32dd4e852dc6c",
-      "size": 53016615,
-      "sig": "57c4c4d843c33ff7ea197a4811ced91e34b172c8b44baeaef9bdf2f96cccae1443ad37340ea7a8eb0752d177ddb6bd7756ed47077c47391703b073483ec98802"
+      "sha256": "4ba5f55c05b3f914eb714f20d4f6c8669e38dde1a0e2fd681a6c93167130a856",
+      "size": 53018465,
+      "sig": "e74d9960eec38ebf0aae7c9126702d5ac7bf4990d42b71b5edcf8cdd09b4a4fdf2d4e9294907416f04d306e57e863cbf97b4e8db9696af17e31358fef6325d02"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "48bfcbcacfcef6fdae544d0d9cc1cfad1db6d305263b571c8f6d860b25f6ca5e",
-      "size": 100655216,
-      "sig": "6a9e756faa90c46fb05d1661388a149e4932a4269c5e431e6875340ee758c081b887a46a4dcdc7ad32669df534c9d35bef1d673aeb5c4c9b8c4e926ca543f009"
+      "sha256": "8aabb814c33037dd6b0960a87307ba598c554a3f5015e7f0ad944c37eb7325b4",
+      "size": 100658254,
+      "sig": "bea4f4682275a98ed4aafec7c80dae030528dc907b1b34f1c6f663ae096d602daa6a9442fb51ec5ed8e2d48dcd8589761c919acc7840cb1ac3a668920d75670b"
     }
   }
 }
