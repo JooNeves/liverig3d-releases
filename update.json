@@ -1,9 +1,9 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.278",
+  "version": "4.9.279",
   "date": "2026-12-31",
-  "notes": "Rigging, Simulação e Live 3 a 5 vezes mais rápidos (os corpos dos aparelhos passam pela placa gráfica também nestes modos).",
-  "notesEn": "Rigging, Simulation and Live 3 to 5 times faster (fixture bodies now go through the graphics card in these modes too).",
+  "notes": "Simulação: o Robin 600 LEDWash e aparelhos parecidos já mudam de cor por RGBW e têm a luz toda (todos os LED); íris, facas motorizadas, roda de animação, matiz HSB e CTC nos LED passam a funcionar.",
+  "notesEn": "Simulation: the Robin 600 LEDWash and similar fixtures now change colour by RGBW and have their full output (all LEDs); iris, motorised blades, animation wheel, HSB hue and CTC on LEDs now work.",
   "downloads": {
     "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
     "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
@@ -11,15 +11,15 @@
   "packages": {
     "windows": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "8d41700a3991799d72fc148e1e8062e207e2a535f798ef310f4bd98270b6a270",
-      "size": 53076945,
-      "sig": "bca633649168bd2be6b4fdb7ebfd43d2cdb2549548f6747e955b92ba1ce052bcb046dbf4c2deaaaa321ff9e7b94f0629c11539f6bc3ff3e9ee4721533eaf670f"
+      "sha256": "dd32e5757ca8e23a30465bf889ca2cc97d506561df8d854c241d97063de3d0a9",
+      "size": 53092961,
+      "sig": "5345abe307bbc6e1dfd2d5d2f983f65bfd529cfa754575bdef9b6f70b00a7ce54f04531186d4aad322259bd65e49b43f18cd62ddce6ccbd7d82b1c511c0f6d09"
     },
     "mac": {
       "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "48dce1f00cddfcad052f53b8e6469df08fd63533ab457c675219b28d84837b23",
-      "size": 100686982,
-      "sig": "e9348fcee22d95c2ce5397e5fc4771ca9c72e50bcdee81ef0f4c79656f46c7b46d2e46372a0e3babf1b3b00dafadd8febfb09a91fc8e8290222b4a1f1634ec0e"
+      "sha256": "90037da0b363cc0b5874e5d0333b6fcb488703cde79e2aa3d4b9007d5d107779",
+      "size": 100718125,
+      "sig": "968ddad62764220f7bc9ae05c1054824bd55dde14e9d7e5bc78f5057afbeaa122e09feee4da78723771506230d7143aad518a4c6e980b4bf101fe321a3470904"
     }
   }
 }
