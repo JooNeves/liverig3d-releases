@@ -1,25 +1,25 @@
 {
   "format": "rigcalc-updates",
-  "version": "4.9.279",
-  "date": "2026-12-31",
-  "notes": "Simulação: o Robin 600 LEDWash e aparelhos parecidos já mudam de cor por RGBW e têm a luz toda (todos os LED); íris, facas motorizadas, roda de animação, matiz HSB e CTC nos LED passam a funcionar.",
-  "notesEn": "Simulation: the Robin 600 LEDWash and similar fixtures now change colour by RGBW and have their full output (all LEDs); iris, motorised blades, animation wheel, HSB hue and CTC on LEDs now work.",
+  "version": "4.9.281",
+  "date": "2027-01-01",
+  "notes": "Simulação e Live: o Sharpy sem prisma mostra um só feixe; a roda de cores a rodar já muda de cor; o estrobo Pulse pisca à velocidade certa; entre duas cores da roda o feixe sai com as duas metades, como a máquina real.",
+  "notesEn": "Simulation and Live: the Sharpy with no prism shows a single beam; a spinning colour wheel now changes colour; the Pulse strobe flashes at the right speed; between two colours of the wheel the beam shows both halves, as on the real fixture.",
   "downloads": {
-    "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-    "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg"
+    "windows": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-4.9.281-windows.zip",
+    "mac": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-4.9.281-mac.dmg"
   },
   "packages": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-windows.zip",
-      "sha256": "dd32e5757ca8e23a30465bf889ca2cc97d506561df8d854c241d97063de3d0a9",
-      "size": 53092961,
-      "sig": "5345abe307bbc6e1dfd2d5d2f983f65bfd529cfa754575bdef9b6f70b00a7ce54f04531186d4aad322259bd65e49b43f18cd62ddce6ccbd7d82b1c511c0f6d09"
+      "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/windows/LiveRig3D-4.9.281-windows.zip",
+      "sha256": "fa86dc219750848fbab51130232e4ab7a14f0e61fffa4c2f55e536856f00e09c",
+      "size": 53098274,
+      "sig": "3a031d6ed1921c96d79e4b66988a3a2271ab865f893a97cdf966b5c4435143e11cc768618750d77df5ea226691d16b0424c2e4de2ce82d4e453b740f56e8840c"
     },
     "mac": {
-      "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-mac.dmg",
-      "sha256": "90037da0b363cc0b5874e5d0333b6fcb488703cde79e2aa3d4b9007d5d107779",
-      "size": 100718125,
-      "sig": "968ddad62764220f7bc9ae05c1054824bd55dde14e9d7e5bc78f5057afbeaa122e09feee4da78723771506230d7143aad518a4c6e980b4bf101fe321a3470904"
+      "url": "https://raw.githubusercontent.com/JooNeves/liverig3d-releases/main/mac/LiveRig3D-4.9.281-mac.dmg",
+      "sha256": "f44ba8802869f4be7bf751e68ed0a785e7e8cbd2b9fb30cbcbd006bba115befa",
+      "size": 100726213,
+      "sig": "8eb8c9300daf322be6017fc76a6e27ed18e74a527e5ead9df5a0873e0e726708da17f35147d2a05b5d61822a20bd239bdce0f0c7715c7ccf0abcf91863ca3e00"
     }
   }
 }
